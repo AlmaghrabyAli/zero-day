@@ -1,0 +1,32 @@
+{
+  "story": "Invented by Charles Wheatstone in 1854 and championed by Lord Playfair, this was the first widely used practical digraph cipher—encrypting pairs of letters rather than single characters.",
+  "simpleExplanation": "Write the alphabet (squishing I and J together) into a 5×5 bingo square starting with a secret keyword. Break your message into pairs of letters and move them inside the square by row, column, or rectangle corners!",
+  "steps": [
+    "Build a 5×5 grid using unique letters from the keyword followed by the remaining alphabet (merging J into I).",
+    "Normalize the message to uppercase A–Z, replace J with I, insert X between duplicate letters in a pair, and add a trailing X if the length is odd.",
+    "For each pair: same row → shift right (left to decrypt); same column → shift down (up to decrypt); rectangle → swap columns.",
+    "Output is the concatenated encrypted digraphs."
+  ],
+  "example": {
+    "headers": ["Pair", "Position rule (PLAYFAIR EXAMPLE)", "Output"],
+    "rows": [
+      ["HI", "Rectangle corners", "BM"],
+      ["DE", "Same column", "OD"],
+      ["TH", "Rectangle corners", "ZB"],
+      ["EG", "Rectangle corners", "XD"],
+      ["OL", "Rectangle corners", "NA"]
+    ]
+  },
+  "strengths": [
+    "Encrypting 600 possible digraphs hides single-letter frequencies.",
+    "Fast to execute manually with no machines required."
+  ],
+  "weaknesses": [
+    "Digraph frequency analysis still reveals common pairs like TH, HE, and IN.",
+    "Normalization removes spaces/punctuation and may insert X letters."
+  ],
+  "uses": [
+    "Wartime tactical field messaging in WWI and early WWII.",
+    "Teaching block/digraph substitution concepts."
+  ]
+}

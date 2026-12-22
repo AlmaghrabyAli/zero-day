@@ -1,0 +1,767 @@
+{
+  "app": {
+    "name": "Zero Day",
+    "skipToContent": "Skip to content",
+    "footerCredit": "Educational project by team Zero Day",
+    "processedLocally": "Processed in your browser"
+  },
+  "nav": {
+    "home": "Home",
+    "algorithms": "Algorithms",
+    "attackLab": "Attack Lab",
+    "attackLabShort": "Attack Lab",
+    "secretChat": "Secret Chat",
+    "secretChatShort": "Chat",
+    "game": "Game",
+    "more": "More",
+    "timeline": "Timeline",
+    "selfTest": "Self-Test",
+    "presenterMode": "Presenter Mode",
+    "settings": "Settings",
+    "about": "About",
+    "themeToggle": "Switch theme",
+    "langToggle": "Switch language",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Bottom navigation"
+  },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System"
+  },
+  "categories": {
+    "all": "All",
+    "classical": "Classical",
+    "modern": "Modern",
+    "public-key": "Public-key",
+    "hash": "Hash"
+  },
+  "techniques": {
+    "substitution": "Substitution",
+    "transposition": "Transposition"
+  },
+  "status": {
+    "secure": "Secure",
+    "legacy": "Legacy",
+    "broken": "Broken",
+    "educational": "Educational",
+    "not-encryption": "Not Encryption"
+  },
+  "algorithms": {
+    "caesar": { "name": "Caesar", "description": "Monoalphabetic substitution that shifts every letter by a fixed number." },
+    "monoalphabetic": { "name": "Monoalphabetic", "description": "Monoalphabetic substitution replacing each letter with one fixed letter from a custom alphabet." },
+    "vigenere": { "name": "Vigenere", "description": "Polyalphabetic substitution cipher using different shifts driven by a repeating keyword." },
+    "playfair": { "name": "Playfair", "description": "Encrypt pairs of letters using a 5×5 key grid." },
+    "rail-fence": { "name": "Rail Fence", "description": "Rearrange characters along a zigzag pattern of rails." },
+    "row-column": { "name": "Row-Column Transposition", "description": "Write text in rows and read columns in the alphabetical order of a key." },
+    "hill": { "name": "Hill", "description": "Encrypt letter blocks with matrix multiplication mod 26." },
+    "one-time-pad": { "name": "One-Time Pad", "description": "Add a random key equal in length to the message." },
+    "enigma": { "name": "Enigma", "description": "Historic electro-mechanical rotor cipher machine." },
+    "des": { "name": "DES", "description": "Classic 1977 Feistel block cipher with a small 56-bit key." },
+    "aes": { "name": "AES", "description": "Modern authenticated standard powered by Web Crypto." },
+    "rsa": { "name": "RSA", "description": "Public-key encryption using large prime numbers." },
+    "diffie-hellman": { "name": "Diffie-Hellman", "description": "Agree on a shared secret over a public channel." },
+    "sha256": { "name": "SHA-256", "description": "One-way 256-bit fingerprint. Not encryption." }
+  },
+  "tabs": {
+    "try": "Try",
+    "visualize": "Visualize",
+    "learn": "Learn",
+    "quiz": "Quiz"
+  },
+  "common": {
+    "encrypt": "Encrypt",
+    "decrypt": "Decrypt",
+    "hash": "Hash",
+    "calculate": "Calculate",
+    "copy": "Copy",
+    "copied": "Copied to clipboard",
+    "copyFailed": "Could not copy to clipboard",
+    "clear": "Clear",
+    "swap": "Swap",
+    "useAsInput": "Use as input",
+    "tryExample": "Try an example",
+    "advanced": "Advanced",
+    "open": "Open",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "backToAlgorithms": "Back to Algorithms",
+    "backHome": "Back to Home",
+    "show": "Show",
+    "hide": "Hide",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "decrease": "Decrease",
+    "increase": "Increase",
+    "search": "Search",
+    "loading": "Loading…",
+    "videoComingSoon": "Video coming soon",
+    "videoExternalNote": "Embedded from YouTube (privacy-enhanced mode). Loads lazily when you scroll to it.",
+    "playVideo": "Load and play video",
+    "dismiss": "Dismiss notification"
+  },
+  "formats": {
+    "text": "Text",
+    "hex": "Hex",
+    "base64": "Base64"
+  },
+  "fields": {
+    "common": {
+      "outputFormat": {
+        "label": "Output format",
+        "helper": "Choose how encrypted bytes are displayed."
+      }
+    },
+    "caesar": {
+      "shift": { "label": "Shift", "helper": "Choose a whole number from 1 to 25." }
+    },
+    "monoalphabetic": {
+      "keyword": { "label": "Keyword", "helper": "Letters only (A to Z), 1 to 26 letters. Duplicates are removed and remaining letters follow in order." },
+      "customAlphabet": { "label": "Custom alphabet", "helper": "Optional. Exactly 26 different letters (A to Z); overrides the keyword." }
+    },
+    "vigenere": {
+      "key": { "label": "Keyword", "helper": "Letters only (A to Z), 1 to 32 characters." }
+    },
+    "playfair": {
+      "key": { "label": "Keyword", "helper": "Letters only (A to Z). J merges with I." }
+    },
+    "railFence": {
+      "rails": { "label": "Rails", "helper": "Choose between 2 and 10 rails." }
+    },
+    "rowColumn": {
+      "key": { "label": "Key", "helper": "Letters only (2 to 20 letters, no longer than text). Columns are read in alphabetical key order (e.g. CADB means order 3 1 4 2)." }
+    },
+    "hill": {
+      "size": { "label": "Matrix size", "helper": "Choose a 2×2 or 3×3 key matrix.", "two": "2 × 2", "three": "3 × 3" },
+      "matrix": { "label": "Key matrix", "helper": "Integers mod 26. Matrix must be invertible." }
+    },
+    "otp": {
+      "key": { "label": "One-time key", "helper": "Leave empty on Encrypt to generate a secure random key." }
+    },
+    "enigma": {
+      "rotors": { "label": "Rotor order", "helper": "Select Rotors I, II, III in any order. Reflector B is fixed." },
+      "positions": { "label": "Start positions", "helper": "Three letters from A to Z (left to right)." },
+      "plugboard": { "label": "Plugboard pairs", "helper": "Optional, up to 10 pairs like AB CD." }
+    },
+    "des": {
+      "key": { "label": "Key", "helper": "Exactly 8 characters or 16 hex digits." }
+    },
+    "aes": {
+      "password": { "label": "Password", "helper": "Derives an encryption key via PBKDF2-SHA-256." },
+      "keyBits": { "label": "Key size", "helper": "128-bit or 256-bit AES key.", "b128": "128-bit", "b256": "256-bit (recommended)" },
+      "mode": { "label": "Cipher mode", "helper": "GCM detects tampering; CBC does not.", "gcm": "GCM (recommended)", "cbc": "CBC (no tamper detection)" }
+    },
+    "rsa": {
+      "mode": { "label": "Mode", "helper": "Learn mode uses small primes; Real mode uses 2048-bit RSA-OAEP.", "learn": "Learn mode (BigInt)", "real": "Real mode (RSA-OAEP)" },
+      "p": { "label": "Prime p", "helper": "Choose a prime number." },
+      "q": { "label": "Prime q", "helper": "Choose a different prime number." },
+      "e": { "label": "Public exponent e", "helper": "Coprime with φ(n)." }
+    },
+    "dh": {
+      "p": { "label": "Prime modulus p", "helper": "A prime number greater than 2." },
+      "g": { "label": "Generator g", "helper": "An integer between 2 and p − 1." },
+      "a": { "label": "Alice's secret a", "helper": "Private integer from 1 to p − 1." },
+      "b": { "label": "Bob's secret b", "helper": "Private integer from 1 to p − 1." }
+    }
+  },
+  "notices": {
+    "educationalOnly": "Educational only. Do not use for real secrets.",
+    "playfairNormalized": "Playfair removes spaces and may add X. This is normal.",
+    "hillNormalized": "Hill removes non-letters and may pad with X to fill a block. This is normal.",
+    "otpNeverReuse": "Never reuse this key.",
+    "desLegacy": "DES keys are too small for real security. Legacy educational cipher.",
+    "aesCbcWarning": "Warning: AES-CBC has no tamper detection. Prefer AES-GCM for real security.",
+    "dhToy": "This is a toy example. Real systems use huge numbers or elliptic curves.",
+    "sha256OneWay": "SHA-256 is a one-way fingerprint, not encryption. You cannot decrypt a hash."
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Please try again.",
+    "pageTitle": "Something went wrong",
+    "pageBody": "We hit an unexpected issue displaying this screen. Your text was not sent anywhere.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "We could not find that page. Check the address or return home.",
+    "common": {
+      "emptyText": "Type some text first.",
+      "maxLength": "Text is too long. Maximum length is {{max}} characters.",
+      "invalidCiphertext": "This does not look like valid encrypted text for this algorithm.",
+      "noWebCrypto": "Your browser does not provide Web Crypto here. Open Zero Day over HTTPS or localhost."
+    },
+    "caesar": {
+      "shift": "The shift must be a number from 1 to 25."
+    },
+    "monoalphabetic": {
+      "keyword": "The keyword must contain letters only (A to Z), 1 to 26 characters.",
+      "customAlphabet": "The custom alphabet must contain exactly 26 different letters (A to Z)."
+    },
+    "vigenere": {
+      "key": "The key must contain letters only (A to Z)."
+    },
+    "playfair": {
+      "key": "The key must contain letters only (A to Z).",
+      "noLetters": "Enter at least one letter from A to Z."
+    },
+    "railFence": {
+      "rails": "Choose between 2 and 10 rails, and no more than the text length."
+    },
+    "rowColumn": {
+      "key": "The key must contain 2 to 20 English letters (A to Z).",
+      "keyLongerThanText": "The key cannot be longer than the text."
+    },
+    "hill": {
+      "matrix": "This key matrix cannot be reversed. Try different numbers.",
+      "noLetters": "Enter at least one letter from A to Z."
+    },
+    "otp": {
+      "key": "The key must have the same number of letters as the text.",
+      "noLetters": "Enter at least one letter from A to Z."
+    },
+    "enigma": {
+      "rotors": "Pick three different rotors from I, II, and III.",
+      "positions": "Enter three starting letters from A to Z.",
+      "plugboard": "Each letter can be in only one plug pair."
+    },
+    "des": {
+      "key": "The key must be exactly 8 characters (or 16 hex digits).",
+      "decryptFailed": "This key does not match, or the data was changed."
+    },
+    "aes": {
+      "password": "Enter a password.",
+      "decryptFailed": "This password does not match, or the data was changed."
+    },
+    "rsa": {
+      "primes": "Both numbers must be different prime numbers.",
+      "exponent": "Choose an exponent e between 2 and φ(n) − 1 that shares no factor with φ(n).",
+      "nTooSmall": "n is too small for this text. Choose bigger primes.",
+      "tooLong": "This message is {{actual}} bytes. RSA-OAEP 2048-bit allows up to {{max}} bytes.",
+      "missingKey": "Generate or paste a key first.",
+      "invalidKey": "This does not look like a valid RSA JWK key.",
+      "decryptFailed": "This private key does not match, or the data was changed."
+    },
+    "dh": {
+      "values": "Choose a prime p and a generator between 2 and p minus 1."
+    },
+    "attackLab": {
+      "rsaInvalidN": "Enter a whole number greater than 3 to factor.",
+      "rsaTooLarge": "Trial division is limited to numbers below 10¹². Real RSA keys are far too large to factor this way.",
+      "rsaIsPrime": "That number is prime and cannot be factored into two smaller numbers."
+    }
+  },
+  "rsaSteps": {
+    "computeN": "Compute modulus n",
+    "computePhi": "Compute totient φ(n)",
+    "checkE": "Verify exponent e",
+    "computeD": "Compute private exponent d",
+    "charEncrypt": "Encrypt & decrypt character"
+  },
+  "dhSteps": {
+    "alicePublic": "Alice computes public value A",
+    "bobPublic": "Bob computes public value B",
+    "aliceSecret": "Alice computes shared secret",
+    "bobSecret": "Bob computes shared secret"
+  },
+  "pages": {
+    "home": { "title": "Zero Day", "subtitle": "Learn, try, and break cryptography in your browser." },
+    "algorithms": { "title": "Algorithms", "subtitle": "Explore all {{count}} agreed cryptographic algorithms." },
+    "attackLab": { "title": "Attack Lab", "subtitle": "Break weak ciphers step by step." },
+    "caesarBruteForce": { "title": "Caesar Brute-Force", "subtitle": "Try all 25 shifts and score English likelihood." },
+    "rsaFactoring": { "title": "Small RSA Factoring", "subtitle": "Factor small moduli n to recover p, q, and d." },
+    "secretChat": { "title": "Secret Chat", "subtitle": "Watch Alice, Eve, and Bob over an untrusted network." },
+    "game": { "title": "Spy Game", "subtitle": "Complete 3 cipher missions." },
+    "selfTest": { "title": "Self-Test", "subtitle": "Run all {{count}} known-answer verification vectors." },
+    "timeline": { "title": "Timeline", "subtitle": "Eight milestones in cryptography history." },
+    "about": { "title": "About", "subtitle": "Educational project by team Zero Day." },
+    "settings": { "title": "Settings", "subtitle": "Customize language, theme, motion, and presenter view." }
+  },
+  "home": {
+    "heroTitle": "See how encryption actually works.",
+    "heroSubtitle": "Try {{count}} real cryptographic algorithms, step through how they transform your text, learn their limits, and test how weak ciphers break—all inside your browser.",
+    "ctaPrimary": "Try an algorithm",
+    "ctaSecondary": "Explore all {{count}}",
+    "pathsTitle": "Choose your path",
+    "paths": {
+      "try": { "title": "Try", "description": "Encrypt and decrypt real text across {{count}} algorithms." },
+      "learn": { "title": "Learn", "description": "Read concise guides, visualize steps, and take quick quizzes." },
+      "break": { "title": "Break", "description": "Test weak ciphers in the Attack Lab." },
+      "play": { "title": "Play", "description": "Solve 3 cipher missions in the spy game." }
+    },
+    "chipsTitle": "All {{count}} algorithms",
+    "benefitsTitle": "Built for clarity and privacy",
+    "benefits": {
+      "local": { "title": "100% in your browser", "description": "Your messages, keys, and passwords never leave your device." },
+      "real": { "title": "Real math, verified live", "description": "Every cipher passes known-answer vectors in our Self-Test page." },
+      "bilingual": { "title": "English & Arabic (RTL)", "description": "Full dark and light themes with accessible keyboard controls." }
+    }
+  },
+  "catalog": {
+    "searchLabel": "Search algorithms",
+    "searchPlaceholder": "Search by name or category…",
+    "badgeHelpLabel": "What do status badges mean?",
+    "badgeHelpText": "Educational: for learning only. Legacy: outdated and weak. Secure: safe when used properly. Not Encryption: one-way hash.",
+    "emptyTitle": "No algorithm found.",
+    "emptyDescription": "Try another word or clear the category filter.",
+    "clearSearch": "Clear search",
+    "resultCount": "{{count}} algorithms"
+  },
+  "tryPanel": {
+    "operationLabel": "Operation",
+    "inputLabel": "Input text",
+    "cipherInputLabel": "Encrypted text",
+    "inputPlaceholder": "Type or paste your message here…",
+    "outputLabel": "Result",
+    "outputEmpty": "Your result will appear here.",
+    "generatePassword": "Generate strong password",
+    "generatedOtpKey": "Generated one-time key",
+    "rsaKeysTitle": "2048-bit RSA-OAEP Key Pair",
+    "rsaGenerate": "Generate key pair",
+    "rsaGenerating": "Generating 2048-bit keys…",
+    "rsaPublicKey": "Public key (JWK — safe to share)",
+    "rsaPrivateKey": "Private key (JWK — keep secret!)",
+    "rsaPrivateWarning": "Never share your private key. Keys exist only in memory and are cleared when you leave this page.",
+    "rsaLearnKeys": "Derived key values",
+    "dhSharedMatch": "Both sides computed the exact same shared secret!",
+    "dhAlicePublic": "Alice sends A",
+    "dhBobPublic": "Bob sends B",
+    "dhAliceSecret": "Alice's secret",
+    "dhBobSecret": "Bob's secret",
+    "formatLabel": "Display format",
+    "byteLimitHint": "Real RSA-OAEP 2048-bit accepts up to 190 UTF-8 bytes.",
+    "monoRandomAlphabet": "Random alphabet",
+    "monoMappingTitle": "Live substitution mapping (A to Z)",
+    "monoMappingPlain": "Plain",
+    "monoMappingCipher": "Cipher",
+    "monoMappingCustomNote": "Using custom alphabet override.",
+    "monoMappingKeywordNote": "Built from keyword (duplicates removed, remaining letters in order)."
+  },
+  "visualizer": {
+    "noVisualizerTitle": "No animation yet.",
+    "noVisualizerDesc": "See the Learn tab for worked examples and step-by-step explanations.",
+    "enigmaInTry": "The interactive Enigma machine visualizer lives right inside the Try tab.",
+    "goToLearn": "Open Learn tab",
+    "goToTry": "Open Try tab",
+    "stepCounter": "Step {{current}} of {{total}}",
+    "play": "Play",
+    "pause": "Pause",
+    "speed": "Speed",
+    "scrubberLabel": "Step progress",
+    "caesarInputLabel": "Sample text to animate",
+    "caesarShiftLabel": "Shift",
+    "caesarExplainLetter": "Character '{{char}}' (index {{from}}) shifts by {{shift}} → '{{result}}' (index {{to}}).",
+    "caesarExplainWrap": " Wrapped past Z/A modulo 26.",
+    "caesarExplainPassthrough": "Character '{{char}}' is not a Latin letter A–Z, so it passes through unchanged.",
+    "caesarOuter": "Plain (outer)",
+    "caesarInner": "Cipher (inner)",
+    "vigenereInputLabel": "Sample text",
+    "vigenereKeyLabel": "Keyword",
+    "vigenereExplainLetter": "Plain '{{char}}' + key '{{key}}' (shift +{{shift}}) intersects at '{{result}}'.",
+    "vigenereExplainPassthrough": "Character '{{char}}' passes through without advancing the keyword.",
+    "rsaSampleLabel": "Sample text (short)",
+    "rsaSampleTitle": "Step-by-step RSA math",
+    "avalancheTitle": "SHA-256 Avalanche Effect",
+    "avalancheSubtitle": "Edit either input slightly and watch how many of the 256 hash bits flip.",
+    "avalancheInputA": "Input A",
+    "avalancheInputB": "Input B",
+    "avalancheDiffSummary": "{{bits}} of {{total}} bits differ ({{pct}}%)",
+    "avalancheReset": "Reset example",
+    "showMath": "Show the math",
+    "hideMath": "Hide the math",
+    "showingFirst": "Showing the first {{max}} characters.",
+    "showingFirstBytes": "Showing the first {{max}} bytes (one block).",
+    "outputSoFar": "Output so far",
+    "emptyPrompt": "Enter text above to start the step-by-step animation.",
+    "tryExample": "Try an example",
+    "direction": "Direction",
+    "roundCounter": "Round {{round}} of {{total}}",
+    "legendActive": "Active item",
+    "legendKey": "Key / secret",
+    "legendResult": "Result",
+    "playfairInputLabel": "Text to visualize",
+    "playfairKeyLabel": "Keyword",
+    "playfairGridTitle": "5×5 Key Grid (J merged with I)",
+    "playfairPairsTitle": "Digraph pairs",
+    "playfairRuleRow": "Same row",
+    "playfairRuleCol": "Same column",
+    "playfairRuleRect": "Rectangle corners",
+    "playfairExplainGrid": "We fill the 5×5 grid with the unique letters of the keyword '{{key}}', then add the remaining letters of A–Z (J merges into I).",
+    "playfairExplainGridMerged": " Note: J in the keyword was merged into I.",
+    "playfairExplainNormalize": "We remove spaces and non-letters, split into pairs, yielding: {{pairs}}.",
+    "playfairExplainNormalizeX": " We inserted X to separate repeated letters or complete an odd pair.",
+    "playfairExplainPairRow": "Pair '{{a}}{{b}}': both letters share row {{row}}, so we shift each letter one step {{dir}} (wrapping around) to get '{{outA}}{{outB}}'.",
+    "playfairExplainPairCol": "Pair '{{a}}{{b}}': both letters share column {{col}}, so we shift each letter one step {{dir}} (wrapping around) to get '{{outA}}{{outB}}'.",
+    "playfairExplainPairRect": "Pair '{{a}}{{b}}': they form opposite corners of a rectangle, so each swaps to the other letter's column in its own row, giving '{{outA}}{{outB}}'.",
+    "playfairDirRight": "right",
+    "playfairDirLeft": "left",
+    "playfairDirDown": "down",
+    "playfairDirUp": "up",
+    "playfairSrSummary": "Playfair 5x5 grid showing pair transformation step {{current}} of {{total}}.",
+    "railInputLabel": "Text to visualize",
+    "railRailsLabel": "Rails",
+    "railExplainPlace": "We place character '{{char}}' on rail {{rail}} (column {{col}}) moving along the zigzag path.",
+    "railExplainReadRow": "Now we read rail {{rail}} from left to right: '{{chars}}', appending it to the output.",
+    "railExplainMark": "To decrypt, we first trace the zigzag path to mark where {{total}} characters belong across {{rails}} rails.",
+    "railExplainFillRow": "We fill the marked spots on rail {{rail}} with the next slice of ciphertext: '{{chars}}'.",
+    "railExplainReadZigzag": "Reading back along the zigzag path, column {{col}} on rail {{rail}} gives '{{char}}'.",
+    "railSpaceHint": "(space)",
+    "railSrSummary": "Rail Fence zigzag grid with {{rails}} rails, step {{current}} of {{total}}.",
+    "hillInputLabel": "Text to visualize",
+    "hillSizeLabel": "Matrix size",
+    "hillMatrixLabel": "Key matrix (mod 26)",
+    "hillExplainPad": "Hill works in blocks of {{size}} letters, so we padded '{{raw}}' with {{count}} 'X' letter(s) to get '{{padded}}'.",
+    "hillExplainInverse": "To decrypt, we invert the key matrix mod 26: det = {{det}}, det⁻¹ mod 26 = {{detInv}}. Multiplying the adjugate by {{detInv}} gives the inverse matrix shown below.",
+    "hillExplainBlock": "Block '{{block}}' maps to numbers [{{vec}}]. Multiply each row of the matrix by this vector mod 26 to get [{{mods}}], which turns back into '{{out}}'.",
+    "hillVectorLabel": "Block vector",
+    "hillResultLabel": "Result (mod 26)",
+    "hillInverseLabel": "Inverse matrix mod 26",
+    "hillSrSummary": "Hill cipher matrix multiplication step {{current}} of {{total}}.",
+    "otpInputLabel": "Text to visualize",
+    "otpKeyLabel": "Random key (same length)",
+    "otpGenerateKey": "Generate random key",
+    "otpNeverReuse": "Never reuse the key. Using a random key once is what gives One-Time Pad its perfect secrecy.",
+    "otpColPlain": "Plain",
+    "otpColPNum": "#",
+    "otpColKey": "Key",
+    "otpColKNum": "#",
+    "otpColSum": "Sum",
+    "otpColMod": "mod 26",
+    "otpColOut": "Output",
+    "otpExplainEncrypt": "{{plain}} is {{pNum}}, key letter {{key}} is {{kNum}}, so {{pNum}} + {{kNum}} = {{sum}} ≡ {{mod}} (mod 26), which is {{result}}.",
+    "otpExplainDecrypt": "{{plain}} is {{pNum}}, key letter {{key}} is {{kNum}}, so {{pNum}} − {{kNum}} = {{sum}} ≡ {{mod}} (mod 26), which is {{result}}.",
+    "otpSrSummary": "One-Time Pad letter arithmetic table, row {{current}} of {{total}}.",
+    "desInputLabel": "One 8-byte block (16 hex digits or up to 8 chars)",
+    "desKeyLabel": "Key (16 hex digits or 8 chars)",
+    "desLegacyNote": "Legacy algorithm: DES uses a 56-bit effective key and is no longer safe for real secrets. Shown for learning only.",
+    "desExplainInput": "We start with one 64-bit (8-byte) block {{hex}} and an 8-byte key {{key}}.",
+    "desExplainIp": "The Initial Permutation (IP) rearranges all 64 bits of the block into {{ipHex}}.",
+    "desExplainSplit": "We split the 64-bit block into two 32-bit halves: Left (L0 = {{left}}) and Right (R0 = {{right}}).",
+    "desExplainRound": "Round {{round}} of 16 (subkey K{{subkeyNum}}): we expand R{{prevRound}} to 48 bits, XOR with K{{subkeyNum}}, shrink through the 8 S-boxes to 32 bits, permute with P, XOR with L{{prevRound}}, and swap halves.",
+    "desExplainSwap": "After round 16, we perform the final 32-bit swap (R16 || L16 = {{pre}}).",
+    "desExplainFp": "The Final Permutation (FP, inverse of IP) produces the 64-bit output block {{out}}.",
+    "desFlowExpand": "Expand E (32→48 bits)",
+    "desFlowXorKey": "XOR with K{{num}}",
+    "desFlowSbox": "8 S-boxes (48→32 bits)",
+    "desFlowPermP": "Permute P (32 bits)",
+    "desFlowXorLeft": "XOR with L → new R",
+    "desLeftHalf": "Left half (L)",
+    "desRightHalf": "Right half (R)",
+    "desBinaryLabel": "Binary (64 bits)",
+    "desSrSummary": "DES 8-byte block visualizer, step {{current}} of {{total}}.",
+    "aesInputLabel": "One 16-byte block (32 hex digits or up to 16 chars)",
+    "aesKeyLabel": "AES-128 key (32 hex digits or 16 chars)",
+    "aesHonestyNote": "This shows how ONE 16-byte block is processed by AES-128. The real encryption in the Try tab uses AES-GCM with a password-derived key.",
+    "aesStateTitle": "4×4 State Matrix (hex)",
+    "aesRoundKeyTitle": "Round Key (hex)",
+    "aesChangedHint": "Highlighted cells changed in this step.",
+    "aesOpInput": "Input Block",
+    "aesOpSubBytes": "SubBytes",
+    "aesOpShiftRows": "ShiftRows",
+    "aesOpMixColumns": "MixColumns",
+    "aesOpAddRoundKey": "AddRoundKey",
+    "aesExplainInput": "We load the 16 input bytes column by column into the 4×4 state matrix.",
+    "aesExplainAddRoundKey0": "Initial AddRoundKey (Round 0): every byte in the state is XORed with Round Key 0 before the 10 rounds begin.",
+    "aesExplainSubBytes": "Round {{round}} · SubBytes: each byte is replaced using the fixed AES S-box lookup table to hide linear patterns.",
+    "aesExplainShiftRows": "Round {{round}} · ShiftRows: row 1 shifts left 1 byte, row 2 shifts 2 bytes, row 3 shifts 3 bytes so bytes spread across columns.",
+    "aesExplainMixColumns": "Round {{round}} · MixColumns: each 4-byte column is mixed mathematically so one changed byte affects the entire column.",
+    "aesExplainAddRoundKey": "Round {{round}} · AddRoundKey: the state is XORed with Round Key {{round}} derived by key expansion.",
+    "aesNoMixLast": "Note: Round 10 skips MixColumns and ends with AddRoundKey.",
+    "aesSrSummary": "AES-128 4x4 state matrix, {{op}}, round {{round}} of 10.",
+    "dhToyNotice": "Educational toy numbers only. Real Diffie-Hellman uses huge primes (2048+ bits) or elliptic curves.",
+    "dhAlice": "Alice",
+    "dhPublic": "Public channel (Eve can see this)",
+    "dhBob": "Bob",
+    "dhPrivateBadge": "Private",
+    "dhSecretLabel": "Secret",
+    "dhSharedLabel": "Shared secret",
+    "dhExplainAgree": "Alice and Bob publicly agree on prime p = {{p}} and generator g = {{g}}. Eve can see both numbers.",
+    "dhExplainAliceSecret": "Alice picks her private secret a = {{a}} and keeps it strictly on her side. Eve never sees it.",
+    "dhExplainBobSecret": "Bob picks his private secret b = {{b}} and keeps it strictly on his side. Eve never sees it.",
+    "dhExplainComputePublic": "Alice computes A = {{g}}^{{a}} mod {{p}} = {{A}}, and Bob computes B = {{g}}^{{b}} mod {{p}} = {{B}}.",
+    "dhExplainExchange": "They swap A = {{A}} and B = {{B}} over the public channel. Eve sees p, g, A, and B — but not a or b.",
+    "dhExplainComputeShared": "Alice computes {{B}}^{{a}} mod {{p}} = {{sharedAlice}}, and Bob computes {{A}}^{{b}} mod {{p}} = {{sharedBob}}.",
+    "dhExplainMatch": "Both sides reach the exact same shared secret ({{sharedAlice}} = {{sharedBob}}), while Eve only saw p={{p}}, g={{g}}, A={{A}}, B={{B}}!",
+    "dhSrSummary": "Diffie-Hellman key exchange diagram showing Alice, public channel, and Bob, step {{current}} of {{total}}.",
+    "monoInputLabel": "Text to visualize",
+    "monoKeywordLabel": "Keyword",
+    "monoCustomLabel": "Custom alphabet (optional)",
+    "monoExplainEncrypt": "{{char}} becomes {{result}} using the substitution table (position {{pos}}).",
+    "monoExplainDecrypt": "{{char}} maps back to {{result}} by finding it in the substitution table (position {{pos}}).",
+    "monoExplainPassthrough": "'{{char}}' is not an English letter A–Z, so it passes through unchanged.",
+    "monoPlainRow": "Plain",
+    "monoCipherRow": "Cipher",
+    "monoSrSummary": "Monoalphabetic substitution mapping table, step {{current}} of {{total}}.",
+    "rowColInputLabel": "Text to visualize",
+    "rowColKeyLabel": "Key",
+    "rowColOrderNote": "Column read order (left to right): {{order}}",
+    "rowColExplainFillRow": "Fill row {{row}} from left to right with '{{chars}}'. No padding is added.",
+    "rowColExplainReadCol": "Read column #{{rank}} (key letter '{{key}}') from top to bottom to get '{{chars}}'.",
+    "rowColExplainFillCol": "Fill column #{{rank}} (key letter '{{key}}', length {{len}}) from top to bottom with '{{chars}}'.",
+    "rowColExplainReadRow": "Read row {{row}} from left to right to recover '{{chars}}'.",
+    "rowColRowLabel": "R{{num}}",
+    "rowColSrSummary": "Row-Column Transposition grid with key {{key}}, step {{current}} of {{total}}."
+  },
+  "enigma": {
+    "machineTitle": "Enigma I Machine",
+    "reflectorFixed": "Reflector B (fixed)",
+    "ringFixed": "Ring settings fixed at A",
+    "rotorLeft": "Left Rotor",
+    "rotorMiddle": "Middle Rotor",
+    "rotorRight": "Right Rotor",
+    "lampboard": "Lampboard",
+    "keyboard": "Keyboard",
+    "outputTape": "Output tape (groups of 5)",
+    "resetRotors": "Reset rotors to start",
+    "animateText": "Run text through machine",
+    "batchPlaceholder": "Type text to step through the rotors automatically…",
+    "reciprocalNote": "Enigma is reciprocal: the exact same rotor order, start positions, and plugboard both encrypt and decrypt. Switching mode resets rotors to your starting positions.",
+    "signalPath": "Signal path",
+    "plugboardPlaceholder": "e.g. AB CD EF",
+    "lastLit": "Last lit lamp",
+    "doubleStepNote": "Includes the real middle-rotor double-step anomaly."
+  },
+  "learn": {
+    "eli5Toggle": "Explain like I'm 5",
+    "storyTitle": "Background",
+    "stepsTitle": "How it works",
+    "exampleTitle": "Worked example",
+    "strengthsTitle": "Strengths",
+    "weaknessesTitle": "Weaknesses",
+    "usesTitle": "Where it is used",
+    "videoTitle": "Video walkthrough",
+    "chaptersTitle": "Chapters"
+  },
+  "quiz": {
+    "questionProgress": "Question {{current}} of {{total}}",
+    "correct": "Correct!",
+    "incorrect": "Not quite.",
+    "nextQuestion": "Next question",
+    "finishQuiz": "See score",
+    "scoreTitle": "Quiz complete",
+    "scoreSummary": "You answered {{score}} out of {{total}} correctly.",
+    "retry": "Try quiz again"
+  },
+  "selfTest": {
+    "runAll": "Run all tests",
+    "running": "Running tests…",
+    "summaryPassed": "{{passed}} of {{total}} vectors passed",
+    "summaryIdle": "Click \"Run all tests\" to execute all {{count}} known-answer vectors using the same crypto functions as the UI.",
+    "expected": "Expected",
+    "actual": "Actual",
+    "input": "Input",
+    "duration": "Time",
+    "details": "Details",
+    "pass": "PASS",
+    "fail": "FAIL",
+    "pending": "Ready"
+  },
+  "timeline": {
+    "openAlgorithm": "Open algorithm",
+    "expand": "Show details",
+    "collapse": "Hide details"
+  },
+  "about": {
+    "missionTitle": "About Zero Day",
+    "missionBody": "Zero Day is a practical exam project for the Information Security course, designed to make classic and modern cryptography transparent, interactive, and verifiable right in the browser.",
+    "supervisorTitle": "Project Supervisor",
+    "supervisorName": "Eng. David Kamal",
+    "teamTitle": "Team Zero Day",
+    "videoTitle": "RSA Explanation Video",
+    "privacyTitle": "Privacy Statement",
+    "privacyBody": "All encryption, decryption, hashing, and testing happen strictly inside your browser using JavaScript and the Web Crypto API. We never collect analytics, store user messages, or send keys over the network."
+  },
+  "settings": {
+    "languageTitle": "Language",
+    "languageDesc": "Switch between English (LTR) and Arabic (RTL).",
+    "themeTitle": "Theme",
+    "themeDesc": "Choose dark, light, or follow your device setting.",
+    "motionTitle": "Motion",
+    "motionDesc": "Reduce animations such as shimmer and rotor transitions.",
+    "motionSystem": "System",
+    "motionReduce": "Reduce motion",
+    "motionFull": "Full motion",
+    "presenterTitle": "Presenter Mode",
+    "presenterDesc": "Increases text size and hides non-essential UI for classroom demos.",
+    "privacyTitle": "Local Storage & Privacy",
+    "privacyBody": "Zero Day only stores your theme, language, presenter mode, motion preference, and numeric game star counts. Plaintext, ciphertext, passwords, and keys are never saved.",
+    "resetProgress": "Reset game progress",
+    "resetConfirmTitle": "Reset game progress?",
+    "resetConfirmBody": "This clears your saved star counts for the 3 spy game missions.",
+    "resetDone": "Game progress cleared.",
+    "cancel": "Cancel",
+    "confirmReset": "Reset"
+  },
+  "attackLab": {
+    "subtitle": "Test how classic and weak parameters break right in your browser.",
+    "educationalNotice": "Attack Lab runs real cryptanalysis on small educational examples only.",
+    "openTool": "Open tool",
+    "tools": {
+      "caesarBruteForce": {
+        "title": "Caesar Brute-Force",
+        "description": "Try all 25 shifts at once and score every candidate against English frequencies."
+      },
+      "rsaFactoring": {
+        "title": "Small RSA Factoring",
+        "description": "Recover p, q, and private exponent d for small moduli below 10¹²."
+      }
+    },
+    "caesar": {
+      "inputLabel": "Ciphertext to crack",
+      "inputPlaceholder": "Paste Caesar-encrypted text here…",
+      "crack": "Crack",
+      "looksLikeEnglish": "Looks like English",
+      "bestGuessTitle": "Best guess (shift {{shift}})",
+      "allCandidates": "All 25 shifts",
+      "shiftCol": "Shift",
+      "textCol": "Candidate plaintext",
+      "scoreCol": "Chi-square",
+      "lowerBetter": "Lower chi-square score is closer to typical English letter frequencies.",
+      "example": "PHHW PH DW WKH ROG OLEUDUB"
+    },
+    "rsa": {
+      "nLabel": "Modulus n",
+      "nHelper": "Composite integer below 1,000,000,000,000 (10¹²).",
+      "eLabel": "Public exponent e (optional)",
+      "eHelper": "Provide e to recover private exponent d.",
+      "factor": "Factor",
+      "resultTitle": "Factors found",
+      "timeTaken": "Elapsed time: {{ms}} ms",
+      "notSemiprime": "Note: one of these factors is composite, so this n is not a standard semiprime RSA modulus.",
+      "tooLargeTeaching": "Trial division stops at 10¹². Real 2048-bit RSA keys have over 600 decimal digits, making naive factoring completely infeasible."
+    }
+  },
+  "secretChat": {
+    "subtitle": "Watch Alice send a message to Bob while Eve listens on the network.",
+    "cryptoMissing": "Web Crypto API is unavailable in this context. Open the app over HTTPS or localhost to run AES-GCM.",
+    "steps": {
+      "s1": "Step 1: Plaintext",
+      "s2": "Step 2: Encrypted",
+      "s3": "Step 3: Tampered"
+    },
+    "encryptionToggle": "Encryption (AES-GCM 256)",
+    "encryptionDesc": "Uses a fresh random 12-byte IV and in-memory key for every message.",
+    "tamperToggle": "Eve changes the message",
+    "tamperDesc": "Simulates Eve flipping data in transit between Alice and Bob.",
+    "messageLabel": "Alice's message",
+    "messagePlaceholder": "Type a short message to send…",
+    "defaultMessage": "Meet at Gate 4 at 09:00",
+    "send": "Send message",
+    "networkLabel": "Network",
+    "alice": "Alice",
+    "aliceRole": "Sender",
+    "eve": "Eve",
+    "eveRole": "Eavesdropper",
+    "bob": "Bob",
+    "bobRole": "Receiver",
+    "idlePanel": "Send a message to see what arrives here.",
+    "tamperedBadge": "Tampered",
+    "readableBadge": "Readable",
+    "encryptedBadge": "AES-GCM ciphertext",
+    "bobRejected": "Message was changed on the way. Bob rejected it.",
+    "eveModifiedNote": "Eve replaced the text in transit (no authentication).",
+    "eveFlippedNote": "Eve flipped 1 byte of the ciphertext.",
+    "captions": {
+      "idle": "Pick a step or toggle the switches, then press Send message.",
+      "plainClean": "Without encryption, Eve can read Alice's message clearly on the network.",
+      "plainTampered": "Without encryption or authentication, Eve silently changed the message and Bob accepted it.",
+      "encClean": "With AES-GCM enabled, Eve sees only scrambled ciphertext while Bob decrypts the exact message.",
+      "encTampered": "AES-GCM authenticated encryption detected Eve's flipped byte, so Bob rejected the message."
+    }
+  },
+  "game": {
+    "subtitle": "6 escalating cipher levels × 3 rounds each — fresh puzzles every replay!",
+    "progressLabel": "Stars earned: {{earned}} / {{total}}",
+    "playMission": "Play mission",
+    "replayMission": "Replay (new cipher)",
+    "notStarted": "Not started",
+    "backToMissions": "Back to missions",
+    "nextMission": "Next mission",
+    "skipDialogue": "Skip",
+    "nextDialogue": "Next",
+    "speakers": {
+      "chief": "Chief",
+      "pixel": "Pixel",
+      "eve": "Eve",
+      "caesar": "Caesar"
+    },
+    "puzzleTitle": "Intercepted ciphertext",
+    "decodeHint": "Dial in the key to decrypt, or type the secret message directly!",
+    "answerLabel": "Decoded plaintext",
+    "answerPlaceholder": "Type the secret message here…",
+    "shiftGuessLabel": "Try Caesar shift",
+    "keyGuessLabel": "Try Vigenere key",
+    "railsGuessLabel": "Try Rail Fence rails",
+    "matrixGuessLabel": "Try 2×2 key matrix (a,b,c,d)",
+    "rsaKeyLabel": "Enter recovered private exponent d",
+    "rsaFactorHint": "Public key: n = {{n}}  |  e = {{e}}",
+    "rsaTargetHint": "Encrypted blocks:",
+    "decodeButton": "Decode with key",
+    "checkAnswer": "Submit answer",
+    "previewLabel": "Key preview",
+    "getHint": "Hint ({{used}}/{{total}})",
+    "wrongFeedback": "Not the right message yet. Attempts: {{count}}",
+    "resultTitle": "Mission complete!",
+    "resultBody": "You cleared all 3 rounds and unlocked the vault using real {{cipher}} decryption.",
+    "starsEarned": "You earned {{stars}} out of 3 stars.",
+    "starHintNote": "Hint penalty applies if any hint was revealed.",
+    "starWrongNote": "3+ wrong attempts lowers the score by 1 star (minimum 1).",
+    "originalMessage": "Original message",
+    "runtimeNote": "Freshly randomized by the real cipher engine — replay for a brand-new puzzle!",
+    "roundProgress": "Round {{current}} of {{total}}",
+    "roundsPerLevel": "3 rounds per level · fresh puzzle every replay",
+    "scoreLabel": "Score",
+    "bestScoreLabel": "Best score",
+    "streakLabel": "Streak",
+    "bestStreakLabel": "Best streak",
+    "rankLabel": "Rank",
+    "ranks": {
+      "rookie": "Cipher Rookie",
+      "agent": "Field Agent",
+      "analyst": "Code Analyst",
+      "hunter": "Eve Hunter",
+      "legend": "Zero Day Legend"
+    },
+    "timerLabel": "Time left",
+    "timerOn": "Timer on",
+    "timerOff": "Relaxed mode",
+    "nextRound": "Next round",
+    "newChallenge": "New cipher",
+    "tryAgain": "Retry!",
+    "continueAction": "Awesome, continue!",
+    "timeoutTitle": "Time's up! Eve escaped!",
+    "timeoutBody": "Too slow, agent! Ready for a brand-new randomized cipher?",
+    "eveLaughBadge": "Eve laughs!",
+    "victoryBadge": "Vault unlocked!",
+    "speedBonus": "Speed bonus",
+    "streakBonus": "Streak bonus",
+    "roundScore": "Round score: +{{points}}",
+    "totalScore": "Level score: {{points}}",
+    "missionProgressLabel": "Levels cleared",
+    "levelsCount": "6 escalating levels × 3 rounds",
+    "keyClueLabel": "Key clue",
+    "vaultStatus": {
+      "locked": "Vault locked",
+      "shaking": "Rejected!",
+      "unlocked": "Unlocked!"
+    },
+    "taunts": [
+      "Haha! Seriously? That was my easiest lock — try again!",
+      "Even Julius Caesar would laugh at that guess! Focus!",
+      "Is that your best shot? I'm winning without breaking a sweat!",
+      "Vault slammed shut! Double-check the key and try again!",
+      "Not quite, agent! Eve is still one step ahead!",
+      "Nice try… completely wrong though! Give it another spin!"
+    ],
+    "cheers": [
+      "Boom! Vault cracked wide open — Eve didn't see that coming!",
+      "Sharp work, agent! Real crypto unlocked it clean!",
+      "Flawless hit! Eve is furious right now!",
+      "Bullseye! That key snapped the lock right off!",
+      "Unstoppable! Keep that streak burning!",
+      "Textbook codebreaking! On to the next vault!"
+    ],
+    "timeoutTaunts": [
+      "Tick-tock! Time ran out and I grabbed the packet!",
+      "Too slow, agent! I escaped with the key — want a rematch?",
+      "Speed matters in spy work! Spin up a fresh cipher!"
+    ]
+  }
+}
+

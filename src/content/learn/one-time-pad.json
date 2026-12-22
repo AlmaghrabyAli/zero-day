@@ -1,0 +1,32 @@
+{
+  "story": "Patented by Gilbert Vernam in 1919 and mathematically proven unbreakable by Claude Shannon in 1949, the One-Time Pad achieves perfect secrecy—provided its strict rules are never broken.",
+  "simpleExplanation": "Pick a brand-new, totally random letter for every single letter in your secret message. Add them together to lock the message. As long as you throw the key away after using it once, nobody can ever guess the message!",
+  "steps": [
+    "Normalize the message to uppercase A–Z letters.",
+    "Generate a truly random key (via crypto.getRandomValues) with the exact same length as the message.",
+    "Encrypt each letter by computing (plain + key) mod 26.",
+    "Decrypt using the exact same key via (cipher − key + 26) mod 26, then destroy the key."
+  ],
+  "example": {
+    "headers": ["Plain", "Random Key", "(P + K) mod 26", "Cipher"],
+    "rows": [
+      ["H (7)", "X (23)", "30 mod 26 = 4", "E"],
+      ["E (4)", "M (12)", "16 mod 26 = 16", "Q"],
+      ["L (11)", "C (2)", "13 mod 26 = 13", "N"],
+      ["L (11)", "K (10)", "21 mod 26 = 21", "V"],
+      ["O (14)", "L (11)", "25 mod 26 = 25", "Z"]
+    ]
+  },
+  "strengths": [
+    "Information-theoretically unbreakable when the key is truly random, at least as long as the message, kept secret, and used only once.",
+    "Every possible plaintext of the same length is equally likely given only the ciphertext."
+  ],
+  "weaknesses": [
+    "Requires safely delivering a key as long as the message itself.",
+    "Reusing a key even once completely breaks security (two-time pad attack)."
+  ],
+  "uses": [
+    "Historically used for ultra-high-security diplomatic hotlines.",
+    "Educational benchmark defining 'perfect secrecy' in cryptography."
+  ]
+}

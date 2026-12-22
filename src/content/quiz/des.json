@@ -1,0 +1,31 @@
+[
+  {
+    "question": "What is the effective key size of standard DES?",
+    "options": ["56 bits", "128 bits", "256 bits", "2048 bits"],
+    "correctIndex": 0,
+    "explanation": "DES accepts an 8-byte (64-bit) key, where 8 bits are parity bits, leaving only 56 effective key bits."
+  },
+  {
+    "question": "Why is DES labeled \"Legacy\" in Zero Day?",
+    "options": [
+      "It only works on ancient Latin text",
+      "Its 56-bit key is too small for modern security and can be brute-forced",
+      "It cannot be decrypted",
+      "It uses a 5×5 letter grid"
+    ],
+    "correctIndex": 1,
+    "explanation": "DES was replaced by AES, which uses 128-bit or 256-bit keys."
+  },
+  {
+    "question": "What structure does DES repeat for 16 rounds inside every 64-bit block?",
+    "options": ["A Feistel network", "A zigzag rail fence", "Prime factorization", "SHA-256 Merkle tree"],
+    "correctIndex": 0,
+    "explanation": "Feistel networks allow decryption to reuse the exact same round function with the subkeys in reverse order."
+  },
+  {
+    "question": "What does Zero Day prepend to DES-CBC ciphertext output?",
+    "options": ["The plaintext password", "A random 8-byte IV", "The letter X", "A 64-char SHA-256 hash"],
+    "correctIndex": 1,
+    "explanation": "Each encryption uses a fresh random IV from crypto.getRandomValues so identical messages produce different ciphertexts."
+  }
+]

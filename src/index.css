@@ -1,0 +1,707 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+
+@import "./styles/tokens.css";
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-raised: var(--color-surface-raised);
+  --color-surface-inset: var(--color-surface-inset);
+  --color-border: var(--color-border);
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-on-primary: var(--color-on-primary);
+  --color-accent: var(--color-accent);
+  --color-input-bg: var(--color-input-bg);
+  --color-status-secure: var(--color-status-secure);
+  --color-status-legacy: var(--color-status-legacy);
+  --color-status-broken: var(--color-status-broken);
+  --color-status-educational: var(--color-status-educational);
+  --color-status-not-encryption: var(--color-status-not-encryption);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --radius-control: var(--radius-control);
+  --radius-card: var(--radius-card);
+  --radius-modal: var(--radius-modal);
+  --shadow-card: var(--shadow-card);
+  --shadow-overlay: var(--shadow-overlay);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: calc(16px * var(--font-scale));
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang='ar'] {
+    font-family: var(--font-arabic);
+    line-height: 1.65;
+  }
+
+  html[lang='ar'] * {
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  kbd,
+  samp,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Focus ring */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Refined typographic hierarchy */
+  .text-display {
+    font-size: 2.125rem;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+
+  .text-h1 {
+    font-size: 1.75rem;
+    line-height: 1.18;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+
+  .text-h2 {
+    font-size: 1.375rem;
+    line-height: 1.28;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .text-h3 {
+    font-size: 1.125rem;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  @media (min-width: 1024px) {
+    .text-display {
+      font-size: 3.125rem;
+      line-height: 1.06;
+    }
+
+    .text-h1 {
+      font-size: 2.125rem;
+      line-height: 1.14;
+    }
+
+    .text-h2 {
+      font-size: 1.5rem;
+    }
+  }
+
+  html[lang='ar'] .text-display {
+    line-height: 1.44;
+    font-weight: 700;
+  }
+
+  html[lang='ar'] .text-h1 {
+    line-height: 1.38;
+  }
+
+  html[lang='ar'] .text-h2 {
+    line-height: 1.45;
+  }
+
+  html[lang='ar'] .text-h3 {
+    line-height: 1.5;
+  }
+}
+
+/* Precision architectural grid backdrop (pure CSS, dissolves at edges) */
+.zd-hero-grid {
+  background-image:
+    linear-gradient(to right, var(--color-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-grid-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 75% 70% at 62% 42%, black 20%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 62% 42%, black 20%, transparent 80%);
+}
+
+/* CSS 3D stage & subtle hover elevation */
+.zd-perspective-stage {
+  perspective: 1100px;
+}
+
+.zd-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Top-edge light bevel for elevated instrument panels */
+.zd-panel-bevel {
+  box-shadow: var(--shadow-card);
+  background-image: linear-gradient(180deg, var(--color-bevel-top) 0%, transparent 48px);
+}
+
+/* Flowing abyssal azure ambient lighting echoing the Zero Day logo artwork */
+.zd-ambient-bg {
+  background-image:
+    radial-gradient(ellipse 65% 42% at 88% -6%, var(--color-wave-glow-1), transparent 72%),
+    radial-gradient(ellipse 55% 38% at 6% 104%, var(--color-wave-glow-2), transparent 72%);
+}
+
+/* Electric sky-cyan gradient for the "Day" wordmark and display accent */
+.zd-wordmark-day {
+  background: linear-gradient(135deg, var(--grad-brand-start) 0%, var(--grad-brand-mid) 52%, var(--grad-brand-end) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Metallic electric azure primary action button matching the logo swoosh */
+.zd-btn-primary {
+  background-image: var(--grad-btn-primary);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.28) inset,
+    0 8px 22px -8px var(--color-glow-primary);
+}
+.zd-btn-primary:hover:not(:disabled) {
+  background-image: var(--grad-btn-primary-hover);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.34) inset,
+    0 10px 26px -6px var(--color-glow-primary);
+}
+
+/* Luminous horizontal circuit trace divider echoing the underline in the logo */
+.zd-trace-line {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-trace-line) 28%,
+    var(--color-primary) 50%,
+    var(--color-trace-line) 72%,
+    transparent 100%
+  );
+}
+
+/* Logo emblem framing: seamless on dark, crisp abyssal navy jewel frame on light */
+.zd-logo-frame {
+  background-color: var(--color-logo-frame-bg);
+  border: 1px solid var(--color-logo-frame-border);
+}
+[data-theme='dark'] .zd-logo-frame {
+  filter: drop-shadow(0 0 8px rgba(34, 184, 246, 0.28));
+}
+[data-theme='light'] .zd-logo-frame {
+  box-shadow: 0 2px 8px -2px rgba(5, 12, 24, 0.28);
+}
+
+/* Precision cursor-tracking spotlight card with illuminated hairline border */
+.zd-spotlight-card {
+  --mx: -999px;
+  --my: -999px;
+  background-image: linear-gradient(180deg, var(--color-bevel-top) 0%, transparent 56px);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 260ms var(--ease-out-quart),
+    border-color 220ms ease-out,
+    box-shadow 260ms var(--ease-out-quart),
+    background-color 200ms ease-out;
+  will-change: transform;
+}
+.zd-spotlight-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(
+    280px circle at var(--mx) var(--my),
+    var(--color-primary-tint),
+    transparent 68%
+  );
+  opacity: 0;
+  transition: opacity 240ms ease-out;
+  z-index: 1;
+}
+.zd-spotlight-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    220px circle at var(--mx) var(--my),
+    var(--color-primary),
+    transparent 62%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+  z-index: 2;
+}
+.zd-spotlight-card:hover::before {
+  opacity: 1;
+}
+.zd-spotlight-card:hover::after {
+  opacity: 0.72;
+}
+.zd-spotlight-card:hover {
+  border-color: var(--color-primary-border-hover);
+  box-shadow:
+    var(--shadow-card),
+    0 18px 38px -18px var(--color-glow-primary);
+}
+
+/* Enigma brushed anodized casing */
+.zd-enigma-chassis {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(212, 175, 90, 0.08), transparent 70%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #1b2029 0%, #14181f 35%, #101319 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(212, 175, 90, 0.2),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 24px 48px -16px rgba(0, 0, 0, 0.65);
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  inset-inline-start: 16px;
+  z-index: 100;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: 10px 16px;
+  border-radius: var(--radius-control);
+  font-weight: 600;
+  transition: top 150ms ease-out;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Presenter mode hides non-essential clutter */
+html.presenter .presenter-hide {
+  display: none !important;
+}
+
+/* Safe area for mobile bottom tab bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Scrollbar utility for horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Compositor-only purposeful animations */
+@keyframes zd-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes zd-orbit-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes zd-orbit-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes zd-gyro-spin-1 {
+  from {
+    transform: translateZ(-12px) rotateX(68deg) rotateY(-20deg) rotateZ(0deg);
+  }
+  to {
+    transform: translateZ(-12px) rotateX(68deg) rotateY(-20deg) rotateZ(360deg);
+  }
+}
+
+@keyframes zd-gyro-spin-2 {
+  from {
+    transform: translateZ(6px) rotateX(64deg) rotateY(32deg) rotateZ(360deg);
+  }
+  to {
+    transform: translateZ(6px) rotateX(64deg) rotateY(32deg) rotateZ(0deg);
+  }
+}
+
+@keyframes zd-float-slow {
+  0%,
+  100% {
+    transform: translateZ(48px) translateY(0px);
+  }
+  50% {
+    transform: translateZ(48px) translateY(-7px);
+  }
+}
+
+@keyframes zd-packet-travel {
+  0% {
+    transform: translateX(-22px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(22px);
+    opacity: 0;
+  }
+}
+
+@keyframes zd-packet-travel-rtl {
+  0% {
+    transform: translateX(22px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-22px);
+    opacity: 0;
+  }
+}
+
+@keyframes zd-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.zd-orbit-slow {
+  animation: zd-orbit-slow 90s linear infinite;
+  transform-origin: center;
+}
+
+.zd-orbit-reverse {
+  animation: zd-orbit-reverse 64s linear infinite;
+  transform-origin: center;
+}
+
+.zd-gyro-ring-1 {
+  animation: zd-gyro-spin-1 22s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.zd-gyro-ring-2 {
+  animation: zd-gyro-spin-2 28s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.zd-float-slow {
+  animation: zd-float-slow 6.5s ease-in-out infinite;
+}
+
+.zd-packet-pulse {
+  animation: zd-packet-travel 2.1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+html[dir='rtl'] .zd-packet-pulse {
+  animation-name: zd-packet-travel-rtl;
+}
+
+.zd-fade-up {
+  animation: zd-fade-up 460ms var(--ease-out-quart) both;
+}
+
+/* Smooth architectural scroll reveal */
+.zd-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 540ms var(--ease-out-quart),
+    transform 540ms var(--ease-out-quart);
+}
+.zd-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.zd-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface) 25%,
+    var(--color-surface-raised) 50%,
+    var(--color-surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: zd-shimmer 1.6s ease-in-out infinite;
+}
+
+/* 3D Game reaction keyframes (compositor-only) */
+@keyframes zd-vault-shake {
+  0%, 100% { transform: translateX(0); }
+  16% { transform: translateX(-8px) rotate(-0.8deg); }
+  33% { transform: translateX(8px) rotate(0.8deg); }
+  50% { transform: translateX(-6px) rotate(-0.5deg); }
+  66% { transform: translateX(6px) rotate(0.5deg); }
+  82% { transform: translateX(-3px); }
+}
+
+@keyframes zd-eve-pop {
+  0% { opacity: 0; transform: scale(0.92) translateY(10px); }
+  60% { opacity: 1; transform: scale(1.02) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes zd-eve-laugh {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-5px) rotate(-4deg); }
+  50% { transform: translateY(0) rotate(3deg); }
+  75% { transform: translateY(-4px) rotate(-2deg); }
+}
+
+@keyframes zd-win-pop {
+  0% { opacity: 0; transform: scale(0.94) translateY(8px); }
+  65% { opacity: 1; transform: scale(1.02) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes zd-confetti-fall {
+  0% { transform: translateY(-16px) rotate(0deg); opacity: 0; }
+  15% { opacity: 0.95; }
+  100% { transform: translateY(180px) rotate(240deg); opacity: 0; }
+}
+
+@keyframes zd-score-pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  60% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.zd-vault-shake {
+  animation: zd-vault-shake 520ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.zd-eve-pop {
+  animation: zd-eve-pop 340ms var(--ease-out-quart) both;
+}
+
+.zd-eve-laugh {
+  animation: zd-eve-laugh 540ms ease-in-out 2;
+}
+
+.zd-win-pop {
+  animation: zd-win-pop 380ms var(--ease-out-quart) both;
+}
+
+.zd-score-pop {
+  animation: zd-score-pop 420ms var(--ease-out-quart) both;
+}
+
+@keyframes zd-chathead-pop {
+  0% { opacity: 0; transform: scale(0.3) translateY(24px); }
+  55% { opacity: 1; transform: scale(1.1) translateY(-4px); }
+  78% { transform: scale(0.95) translateY(1px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes zd-bubble-open {
+  0% { opacity: 0; transform: scale(0.84) translateY(10px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.zd-chathead-pop {
+  animation: zd-chathead-pop 420ms var(--ease-out-quart) both;
+}
+
+.zd-bubble-open {
+  animation: zd-bubble-open 260ms var(--ease-out-quart) both;
+}
+
+.zd-confetti-shard {
+  position: absolute;
+  top: 0;
+  width: 7px;
+  height: 12px;
+  border-radius: 2px;
+  animation: zd-confetti-fall 1.6s ease-out both;
+}
+
+/* Reduced motion support (both OS preference and Settings toggle) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .zd-skeleton,
+  .zd-orbit-slow,
+  .zd-orbit-reverse,
+  .zd-gyro-ring-1,
+  .zd-gyro-ring-2,
+  .zd-float-slow,
+  .zd-packet-pulse,
+  .zd-fade-up,
+  .zd-vault-shake,
+  .zd-eve-pop,
+  .zd-eve-laugh,
+  .zd-win-pop,
+  .zd-score-pop,
+  .zd-confetti-shard,
+  .zd-chathead-pop,
+  .zd-bubble-open {
+    animation: none !important;
+  }
+  .zd-confetti-shard {
+    display: none !important;
+  }
+  .zd-gyro-ring-1 {
+    transform: translateZ(-12px) rotateX(68deg) rotateY(-20deg) !important;
+  }
+  .zd-gyro-ring-2 {
+    transform: translateZ(6px) rotateX(64deg) rotateY(32deg) !important;
+  }
+  .zd-float-slow {
+    transform: translateZ(48px) !important;
+  }
+  .zd-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html.reduce-motion {
+  scroll-behavior: auto;
+}
+
+html.reduce-motion .zd-skeleton,
+html.reduce-motion .zd-orbit-slow,
+html.reduce-motion .zd-orbit-reverse,
+html.reduce-motion .zd-gyro-ring-1,
+html.reduce-motion .zd-gyro-ring-2,
+html.reduce-motion .zd-float-slow,
+html.reduce-motion .zd-packet-pulse,
+html.reduce-motion .zd-fade-up,
+html.reduce-motion .zd-vault-shake,
+html.reduce-motion .zd-eve-pop,
+html.reduce-motion .zd-eve-laugh,
+html.reduce-motion .zd-win-pop,
+html.reduce-motion .zd-score-pop,
+html.reduce-motion .zd-confetti-shard,
+html.reduce-motion .zd-chathead-pop,
+html.reduce-motion .zd-bubble-open {
+  animation: none !important;
+}
+
+html.reduce-motion .zd-confetti-shard {
+  display: none !important;
+}
+
+html.reduce-motion .zd-gyro-ring-1 {
+  transform: translateZ(-12px) rotateX(68deg) rotateY(-20deg) !important;
+}
+
+html.reduce-motion .zd-gyro-ring-2 {
+  transform: translateZ(6px) rotateX(64deg) rotateY(32deg) !important;
+}
+
+html.reduce-motion .zd-float-slow {
+  transform: translateZ(48px) !important;
+}
+
+html.reduce-motion .zd-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* LTR island helper for Arabic RTL pages */
+.ltr-island {
+  direction: ltr;
+  unicode-bidi: isolate;
+}

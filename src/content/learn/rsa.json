@@ -1,0 +1,32 @@
+{
+  "story": "Published in 1977 by Ron Rivest, Adi Shamir, and Leonard Adleman, RSA solved the key-sharing problem with two linked keys: a public key anyone can use to lock a message, and a private key only the owner keeps to unlock it.",
+  "simpleExplanation": "Imagine handing out open padlocks (your public key) so anyone can snap a message shut in a box—but only YOU hold the matching metal key (your private key) to open it back up!",
+  "steps": [
+    "Choose two distinct prime numbers p and q, then compute n = p × q and φ(n) = (p − 1)(q − 1).",
+    "Pick a public exponent e coprime with φ(n), then compute the private exponent d = e⁻¹ mod φ(n).",
+    "Encrypt: c = mᵉ mod n (in Real mode, Web Crypto applies 2048-bit RSA-OAEP with SHA-256).",
+    "Decrypt: m = cᵈ mod n using the private key."
+  ],
+  "example": {
+    "headers": ["Parameter", "Formula", "Worked Value"],
+    "rows": [
+      ["p, q", "Two distinct primes", "61, 53"],
+      ["n", "p × q", "3233"],
+      ["φ(n)", "(p − 1)(q − 1)", "3120"],
+      ["e, d", "gcd(e, φ)=1, e·d ≡ 1 mod φ", "17, 2753"],
+      ["m = 65 ('A')", "c = 65¹⁷ mod 3233", "2790 → 65"]
+    ]
+  },
+  "strengths": [
+    "Eliminates the need to share a secret encryption key beforehand.",
+    "Real 2048-bit RSA-OAEP with SHA-256 is secure and widely standardized."
+  ],
+  "weaknesses": [
+    "Tiny educational primes can be factored instantly (see Attack Lab).",
+    "Slow for large data—maximum message size for 2048-bit RSA-OAEP SHA-256 is 190 bytes."
+  ],
+  "uses": [
+    "Securely exchanging symmetric AES session keys (hybrid encryption).",
+    "Digital signatures, software updates, and TLS certificates."
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "question": "For the key \"CADB\", in what order are the columns numbered from left to right?",
+    "options": [
+      "1 2 3 4",
+      "3 1 4 2",
+      "2 4 1 3",
+      "4 3 2 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alphabetically: A is 1st (column 2), B is 2nd (column 4), C is 3rd (column 1), and D is 4th (column 3), giving order 3 1 4 2."
+  },
+  {
+    "question": "What happens to letter frequencies when you encrypt a message with Row-Column Transposition?",
+    "options": [
+      "They flatten out completely",
+      "They stay exactly the same as in the plaintext",
+      "Every letter shifts forward by the key length",
+      "Half of the letters are replaced by X"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transposition only rearranges the positions of characters without replacing any character, so frequencies do not change."
+  },
+  {
+    "question": "When a message does not fill the last row completely, how does Zero Day handle decryption?",
+    "options": [
+      "It pads the plaintext with X characters",
+      "It drops the extra characters",
+      "It computes each column's exact length first so the shorter last row is reconstructed accurately",
+      "It refuses to decrypt the message"
+    ],
+    "correctIndex": 2,
+    "explanation": "Columns 0 through (length mod cols) - 1 hold one extra character; computing these lengths first avoids shifting rows."
+  },
+  {
+    "question": "How are repeated letters in a Row-Column key ordered when reading columns?",
+    "options": [
+      "Ties are broken from left to right",
+      "Ties are broken from right to left",
+      "Repeated letters are deleted from the key",
+      "Repeated letters are merged into one column"
+    ],
+    "correctIndex": 0,
+    "explanation": "Identical key letters keep their left-to-right appearance order so both encryption and decryption agree on the exact column sequence."
+  }
+]

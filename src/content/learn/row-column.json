@@ -1,0 +1,32 @@
+{
+  "story": "Row-Column Transposition is a classical transposition cipher that leaves every character completely unchanged and only rearranges their positions. You write the message across rows under a keyword, then read the columns back in the alphabetical order of the keyword's letters (breaking ties from left to right). Because it only shuffles positions, letter frequencies stay identical to the plaintext. Applying transposition more than once (double transposition) makes rearranging the text noticeably harder to undo without the keys.",
+  "simpleExplanation": "Write your message across a grid like words in a notebook, putting one secret key letter above each column. Now rearrange the columns in ABC order and read each column straight down. All the original letters are still there—just scrambled into a new order!",
+  "steps": [
+    "Pick a keyword of 2 to 20 English letters (not longer than the message). Number its letters alphabetically, breaking ties from left to right (for example, CADB becomes column order 3 1 4 2).",
+    "Write the message row by row across a grid with width equal to the key length. Do not add padding—the last row may be shorter.",
+    "Read the characters down each column following the alphabetical key order (1, 2, 3, …).",
+    "To decrypt, calculate how many characters belong in each column first so the shorter last row stays exact, fill columns in key order, and read row by row."
+  ],
+  "example": {
+    "headers": ["Row", "C (3)", "A (1)", "D (4)", "B (2)"],
+    "rows": [
+      ["Row 1", "A", "T", "T", "A"],
+      ["Row 2", "C", "K", "A", "T"],
+      ["Row 3", "D", "A", "W", "N"]
+    ]
+  },
+  "strengths": [
+    "Works on any Unicode text, including spaces, digits, punctuation, and Arabic letters, with exact round-trip decryption.",
+    "Applying Row-Column Transposition more than once can make the scrambled order much harder to reverse.",
+    "Teaches the difference between transposition (moving characters) and substitution (replacing characters)."
+  ],
+  "weaknesses": [
+    "Because the original letters never change, letter frequencies remain identical to the plaintext.",
+    "Short messages or obvious column lengths make the original grid easier to reconstruct.",
+    "Offers no real security on its own for modern secrets."
+  ],
+  "uses": [
+    "Teaching classical transposition ciphers and diffusion concepts.",
+    "Historical field ciphers, often combined with substitution ciphers."
+  ]
+}

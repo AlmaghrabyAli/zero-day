@@ -1,0 +1,41 @@
+[
+  {
+    "question": "How many letters fit in the standard Playfair key grid?",
+    "options": ["16 (4×4)", "25 (5×5)", "26 (2×13)", "36 (6×6)"],
+    "correctIndex": 1,
+    "explanation": "A 5×5 grid holds 25 letters by merging J into I."
+  },
+  {
+    "question": "How does Playfair handle a pair containing two identical letters (like \"LL\")?",
+    "options": [
+      "Deletes the second letter",
+      "Inserts an X between them",
+      "Reverses the whole message",
+      "Leaves them unchanged"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inserting X ensures both letters in a digraph occupy distinct grid positions."
+  },
+  {
+    "question": "Why does decrypt(encrypt(x)) in Playfair sometimes differ slightly from x?",
+    "options": [
+      "It is a one-way hash",
+      "Normalization removes spaces/punctuation, merges J→I, and may add X",
+      "It uses a random IV",
+      "Only half the grid is saved"
+    ],
+    "correctIndex": 1,
+    "explanation": "Decrypt recovers the normalized Playfair text exactly."
+  },
+  {
+    "question": "If two letters in a Playfair pair sit on the same row, how are they encrypted?",
+    "options": [
+      "Each shifts one column to the right (wrapping around)",
+      "They swap positions",
+      "Each shifts one row up",
+      "They are replaced by A"
+    ],
+    "correctIndex": 0,
+    "explanation": "Same row shifts right on encrypt and left on decrypt."
+  }
+]

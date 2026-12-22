@@ -1,0 +1,135 @@
+{
+  "caesar": {
+    "role": "educational",
+    "title": "Caesar Cipher Encryption / Decryption — شرح بالعربي",
+    "channel": "iTeam Academic Group - JU",
+    "url": "https://www.youtube.com/watch?v=YB41BoVlLVU",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic walkthrough of Caesar cipher encryption and decryption with worked examples."
+  },
+  "monoalphabetic": {
+    "role": "educational",
+    "title": "Monoalphabetic Cipher Encryption / Decryption - شرح بالعربي",
+    "channel": "iTeam Academy",
+    "url": "https://www.youtube.com/watch?v=Tu_f31Xb-pg",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic walkthrough of Monoalphabetic substitution cipher encryption and decryption."
+  },
+  "vigenere": {
+    "role": "educational",
+    "title": "Vigenere Cipher Encryption / Decryption — شرح بالعربي",
+    "channel": "iTeam Academic Group - JU",
+    "url": "https://www.youtube.com/watch?v=AagPsvedGHk",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic tutorial covering Vigenère polyalphabetic encryption and decryption."
+  },
+  "playfair": {
+    "role": "educational",
+    "title": "Playfair Cipher Encryption / Decryption — شرح بالعربي",
+    "channel": "iTeam Academic Group - JU",
+    "url": "https://www.youtube.com/watch?v=FoCQDGrIOKo",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic explanation of the 5x5 Playfair matrix and digraph rules."
+  },
+  "rail-fence": {
+    "role": "educational",
+    "title": "أمنية الاتصالات — Rail Fence Cipher (شرح بالعربي)",
+    "channel": "YouTube Arabic",
+    "url": "https://www.youtube.com/watch?v=wsOogIPxrog",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic walkthrough of the zigzag Rail Fence transposition cipher."
+  },
+  "row-column": {
+    "role": "educational",
+    "title": "Row Transposition Cipher Encryption / Decryption - شرح بالعربي - Subtitled",
+    "channel": "iTeam Academy",
+    "url": "https://www.youtube.com/watch?v=3S-dEoxW1kk",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic explanation (with subtitles) of Row-Column Transposition cipher encryption and decryption."
+  },
+  "hill": {
+    "role": "educational",
+    "title": "Hill Cipher Encryption / Decryption — شرح بالعربي",
+    "channel": "iTeam Academic Group - JU",
+    "url": "https://www.youtube.com/watch?v=VB3ysTCD1kA",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic explanation of Hill cipher matrix multiplication and mod 26 inversion."
+  },
+  "one-time-pad": {
+    "role": "educational",
+    "title": "One-Time Pad Encryption — شرح بالعربي",
+    "channel": "YouTube Arabic",
+    "url": "https://www.youtube.com/watch?v=ZCmbewMzMas",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic walkthrough of the One-Time Pad cipher and key-length requirements."
+  },
+  "enigma": {
+    "role": "educational",
+    "title": "158,962,555,217,826,360,000 (Enigma Machine)",
+    "channel": "Numberphile",
+    "url": "https://www.youtube.com/watch?v=G2_Q9FoD-oQ",
+    "language": "en",
+    "duration": null,
+    "note": "Dr. James Grime demonstrates a real Enigma machine and explains its astronomical key space."
+  },
+  "des": {
+    "role": "educational",
+    "title": "Introduction to Data Encryption Standard (DES)",
+    "channel": "Neso Academy",
+    "url": "https://www.youtube.com/watch?v=j53iXhTSi_s",
+    "language": "en",
+    "duration": null,
+    "note": "Clear academic walkthrough of DES block size, 56-bit key, and Feistel network structure."
+  },
+  "aes": {
+    "role": "educational",
+    "title": "AES Explained (Advanced Encryption Standard)",
+    "channel": "Computerphile",
+    "url": "https://www.youtube.com/watch?v=O4xNJsjtN6E",
+    "language": "en",
+    "duration": null,
+    "note": "Dr. Mike Pound explains modern AES encryption intuitively and clearly."
+  },
+  "rsa": {
+    "role": "team-recorded",
+    "title": "Team Zero Day — RSA Walkthrough",
+    "channel": "Team Zero Day",
+    "url": "https://youtu.be/j8ziAyyRx1E",
+    "language": "ar",
+    "duration": null,
+    "note": "Team Zero Day RSA explanation video (unlisted on YouTube).",
+    "chapters": [
+      { "time": "0:00", "label": "Concept" },
+      { "time": "9:00", "label": "Key Generation" },
+      { "time": "13:12", "label": "Encryption" },
+      { "time": "14:50", "label": "Decryption" },
+      { "time": "16:28", "label": "Security and challenge" }
+    ]
+  },
+  "diffie-hellman": {
+    "role": "educational",
+    "title": "خوارزمية Diffie–Hellman بالعربي",
+    "channel": "Marei Morsy",
+    "url": "https://www.youtube.com/watch?v=KOKmY0TtYww",
+    "language": "ar",
+    "duration": null,
+    "note": "Verified Arabic explanation of Diffie–Hellman shared secret key exchange."
+  },
+  "sha256": {
+    "role": "educational",
+    "title": "How secure is 256 bit security?",
+    "channel": "3Blue1Brown",
+    "url": "https://www.youtube.com/watch?v=S9JGmA5_unY",
+    "language": "en",
+    "duration": null,
+    "note": "Visual intuition for the scale of 2^256 security behind SHA-256 and modern cryptography."
+  }
+}

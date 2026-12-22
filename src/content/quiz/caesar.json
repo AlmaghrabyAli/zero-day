@@ -1,0 +1,36 @@
+[
+  {
+    "question": "How many non-trivial secret keys (shifts) exist for the English Caesar cipher?",
+    "options": ["10", "25", "26", "52"],
+    "correctIndex": 1,
+    "explanation": "A shift of 0 or 26 leaves every letter unchanged, so only shifts 1 through 25 actually encrypt the text."
+  },
+  {
+    "question": "What does encrypting \"HELLO\" with Caesar shift 3 produce?",
+    "options": ["KHOOR", "EBIIL", "IFMMP", "JGNNQ"],
+    "correctIndex": 0,
+    "explanation": "H→K, E→H, L→O, L→O, O→R."
+  },
+  {
+    "question": "Why does Zero Day label Caesar as \"Educational\" instead of \"Secure\"?",
+    "options": [
+      "It requires an internet server",
+      "It can be broken instantly by trying all 25 shifts or using frequency analysis",
+      "It only encrypts numbers",
+      "It produces hashes instead of ciphertext"
+    ],
+    "correctIndex": 1,
+    "explanation": "With only 25 possible keys and preserved letter frequencies, Caesar offers no real security."
+  },
+  {
+    "question": "In Zero Day, what happens to Arabic letters, spaces, and emoji during Caesar encryption?",
+    "options": [
+      "They are deleted",
+      "They cause an error",
+      "They pass through unchanged and in place",
+      "They are converted to X"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only Latin letters A–Z and a–z are shifted; all other characters remain untouched so the round trip is exact."
+  }
+]

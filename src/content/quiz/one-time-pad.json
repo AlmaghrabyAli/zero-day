@@ -1,0 +1,36 @@
+[
+  {
+    "question": "When is a One-Time Pad mathematically unbreakable?",
+    "options": [
+      "Whenever the key is at least 4 letters long",
+      "When the key is truly random, at least as long as the message, kept secret, and never reused",
+      "When encrypted with Caesar first",
+      "When saved in localStorage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shannon proved perfect secrecy holds only under all four strict conditions."
+  },
+  {
+    "question": "Why must you NEVER reuse a One-Time Pad key on two different messages?",
+    "options": [
+      "The browser slows down",
+      "Comparing both ciphertexts cancels out the key and leaks the plaintexts",
+      "It turns into SHA-256",
+      "The alphabet shrinks to 13 letters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reusing a key (two-time pad) reveals relationships between both plaintexts."
+  },
+  {
+    "question": "Which randomness source does Zero Day use to generate One-Time Pad keys?",
+    "options": ["Math.random()", "The current clock time", "crypto.getRandomValues()", "Hardcoded letters"],
+    "correctIndex": 2,
+    "explanation": "crypto.getRandomValues provides cryptographically secure randomness with rejection sampling to eliminate bias."
+  },
+  {
+    "question": "Encrypting \"HELLO\" with One-Time Pad key \"XMCKL\" produces:",
+    "options": ["KHOOR", "EQNVZ", "LXFOP", "HIAT"],
+    "correctIndex": 1,
+    "explanation": "(H+X, E+M, L+C, L+K, O+L) mod 26 gives EQNVZ."
+  }
+]

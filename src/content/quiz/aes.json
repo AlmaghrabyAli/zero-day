@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Why does Zero Day recommend AES-GCM over AES-CBC?",
+    "options": [
+      "GCM is older",
+      "GCM provides tamper detection (authentication) in addition to encryption",
+      "CBC requires a 5×5 grid",
+      "GCM hides the key inside localStorage"
+    ],
+    "correctIndex": 1,
+    "explanation": "AES-GCM attaches an authentication tag so modified ciphertext is rejected immediately on decrypt."
+  },
+  {
+    "question": "How does Zero Day turn your typed password into an AES encryption key?",
+    "options": [
+      "Uses the password directly as raw bytes",
+      "PBKDF2-SHA-256 with a random 16-byte salt and 600,000 iterations",
+      "Repeats the password like Vigenere",
+      "Base64 encodes it"
+    ],
+    "correctIndex": 1,
+    "explanation": "PBKDF2 slows down password-guessing attacks and the random salt ensures identical passwords derive different keys."
+  },
+  {
+    "question": "What happens if you encrypt the exact same message twice with the same password in AES-GCM?",
+    "options": [
+      "You get the exact same output",
+      "You get different outputs because a fresh random salt and 12-byte IV are generated each time",
+      "The second encryption fails",
+      "It switches to DES"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fresh random salt + IV prevents attackers from noticing repeated messages."
+  },
+  {
+    "question": "Which key sizes does Zero Day offer for AES?",
+    "options": ["56-bit and 64-bit", "128-bit and 256-bit", "192-bit only", "2048-bit"],
+    "correctIndex": 1,
+    "explanation": "Per requirements, Zero Day offers AES-128 and AES-256 (default) and omits AES-192."
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1",
+    "order": 1,
+    "cipherId": "caesar",
+    "difficulty": 1,
+    "rounds": 3,
+    "timerSeconds": 75,
+    "basePoints": 100,
+    "title": {
+      "en": "Level 1: Caesar's Gate",
+      "ar": "المستوى 1: بوابة قيصر"
+    },
+    "subtitle": {
+      "en": "Caesar Cipher",
+      "ar": "شيفرة قيصر"
+    },
+    "brief": {
+      "en": "Spin the 3D Roman dial across 3 randomized shifts and crack Eve's first gate.",
+      "ar": "لفّ قرص قيصر ثلاثي الأبعاد وفك 3 رسائل جديدة من إيف عشان تفتح أول بوابة!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "Welcome to Zero Day, Agent! Eve locked 6 vaults — each with 3 rotating rounds.",
+          "ar": "أهلاً بيك في Zero Day يا بطل! إيف قفلت 6 خزنات، وكل خزنة فيها 3 جولات وبتتغير كل مرة!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "Haha! You think you can spin my Roman dial? Good luck — I change the shift every single time!",
+          "ar": "هاهاها! فاكر إنك هتعرف تلف القرص وتلقط الإزاحة؟ دي بتتغير في كل جولة وكل ما تعيد!"
+        }
+      },
+      {
+        "speaker": "caesar",
+        "text": {
+          "en": "Rotate the outer wheel carefully. When real English words appear, the gate snaps open!",
+          "ar": "ركز في لفّ القرص 3D — أول ما تشوف كلمات إنجليزية مفهومة، البوابة هتتفتح فوراً!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "Caesar shifts every letter forward by one constant number between 1 and 25.",
+        "ar": "قيصر بيزيح كل حرف نفس العدد الثابت بين 1 و25 — لف القرص لحد ما الكلام يبان!"
+      },
+      {
+        "en": "Watch short words and double letters — they give away the pattern right away.",
+        "ar": "راقب الكلمات القصيرة أو الحروف المكررة جنب بعض، بتفضح الإزاحة بسرعة."
+      },
+      {
+        "en": "Try shift {{shift}} on the 3D Caesar dial to unlock this round!",
+        "ar": "جرّب تلف القرص على إزاحة رقم {{shift}} وهتتفتح معاك على طول!"
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "order": 2,
+    "cipherId": "rail-fence",
+    "difficulty": 1,
+    "rounds": 3,
+    "timerSeconds": 75,
+    "basePoints": 120,
+    "title": {
+      "en": "Level 2: Zigzag Express",
+      "ar": "المستوى 2: سكة الهروب"
+    },
+    "subtitle": {
+      "en": "Rail Fence Cipher",
+      "ar": "شيفرة سياج السكة"
+    },
+    "brief": {
+      "en": "Rebuild the 3D zigzag tracks and unscramble Eve's 3 moving messages.",
+      "ar": "رتّب قضبان السكة ثلاثية الأبعاد ورجّع الحروف لأماكنها في 3 جولات متجددة!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "Eve didn't replace a single letter here — she just threw them onto zigzag rails!",
+          "ar": "المرة دي إيف مغيرتش ولا حرف! هي بس بعثرتهم على قضبان متعرّجة فوق بعض!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "Every letter is right in front of your eyes! Still can't read it? Too bad!",
+          "ar": "كل الحروف قدام عينك أهي! مش عارف تقراها؟ يا عيني عليك!"
+        }
+      },
+      {
+        "speaker": "pixel",
+        "text": {
+          "en": "Watch the 3D rail layers update live as you step between 2 and 5 rails!",
+          "ar": "بص على القضبان الـ 3D وهي بتتغير قدّامك — جرّب من 2 لحد 5 قضبان!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "Rail Fence keeps every original letter — it only changes their reading order.",
+        "ar": "شيفرة سياج السكة مبتغيرش الحروف نفسها، بس بتغير ترتيب قراءتها."
+      },
+      {
+        "en": "Count carefully between 2 and 5 rails until the spaces and words line up cleanly.",
+        "ar": "جرّب عدد قضبان صغير بين 2 و5 لحد ما الجملة تظهر مظبوطة وواضحة."
+      },
+      {
+        "en": "Use {{rails}} rails on the 3D track to restore this message!",
+        "ar": "ظبّط عدد القضبان على {{rails}} وهتفك الرسالة فوراً!"
+      }
+    ]
+  },
+  {
+    "id": "m3",
+    "order": 3,
+    "cipherId": "vigenere",
+    "difficulty": 2,
+    "rounds": 3,
+    "timerSeconds": 95,
+    "basePoints": 150,
+    "title": {
+      "en": "Level 3: Tumbler Lock",
+      "ar": "المستوى 3: أسطوانات فيجنير"
+    },
+    "subtitle": {
+      "en": "Vigenere Cipher",
+      "ar": "شيفرة فيجنير"
+    },
+    "brief": {
+      "en": "Spin the 3D keyword cylinders and match Eve's secret word across 3 rounds.",
+      "ar": "لفّ أسطوانات الكلمة المفتاحية ثلاثية الأبعاد واكشف سر إيف في 3 جولات!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "No more single shifts! Vigenere rotates a different shift for every letter of a secret word.",
+          "ar": "مفيش إزاحة واحدة المرة دي! فيجنير بتستخدم كلمة سر بتغيّر الإزاحة مع كل حرف!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "Try brute-forcing that! You'll need the exact keyword for all 3 rounds!",
+          "ar": "جرّب بقى تلف زي المجنون! المرة دي لازم تعرف الكلمة المفتاحية بالظبط في الـ 3 جولات!"
+        }
+      },
+      {
+        "speaker": "pixel",
+        "text": {
+          "en": "Check the Key Clue badge — it tells you the keyword length (and you can pull a hint if stuck)!",
+          "ar": "بص على خانة «خيط المفتاح» — هتقولك عدد حروف الكلمة، ولو اتزنقت استخدم تلميح!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "This round's keyword has {{keyLength}} uppercase English letters.",
+        "ar": "الكلمة المفتاحية في الجولة دي مكوّنة من {{keyLength}} حروف إنجليزية بالضبط."
+      },
+      {
+        "en": "The keyword starts with '{{keyFirst}}' — spin the 3D tumblers as you type!",
+        "ar": "أول حرف في الكلمة المفتاحية هو '{{keyFirst}}' — كمّل وشوف الأسطوانات بتدور!"
+      },
+      {
+        "en": "Try the exact keyword '{{key}}' to snap the tumblers open!",
+        "ar": "اكتب الكلمة المفتاحية '{{key}}' وهتسمع صوت الخزنة وهي بتتفتح!"
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "order": 4,
+    "cipherId": "playfair",
+    "difficulty": 2,
+    "rounds": 3,
+    "timerSeconds": 105,
+    "basePoints": 180,
+    "title": {
+      "en": "Level 4: Matrix Grid",
+      "ar": "المستوى 4: شبكة بلايفير"
+    },
+    "subtitle": {
+      "en": "Playfair Cipher",
+      "ar": "شيفرة بلايفير"
+    },
+    "brief": {
+      "en": "Pop the 3D 5×5 Playfair grid tiles forward and decode paired digraph letters.",
+      "ar": "فعّل شبكة بلايفير الـ 5×5 ثلاثية الأبعاد وفك تشفير أزواج الحروف في 3 جولات!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "Playfair hides letter frequencies by encrypting two letters at a time inside a 5×5 key grid.",
+          "ar": "بلايفير بتلعب بحرفين مع بعض جوه شبكة 5×5 — يعني تحليل الحرف الواحد لوحده مش هينفع!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "I merged J into I and scrambled the whole 5×5 grid! Still smiling?",
+          "ar": "دمجت الجي في الآي ولخبطت الشبكة كلها! لسه مبتسم ولا إيه؟"
+        }
+      },
+      {
+        "speaker": "pixel",
+        "text": {
+          "en": "Type a keyword to watch the 3D grid rebuild in real time — matching letters pop right out!",
+          "ar": "اكتب أي كلمة مفتاحية وشوف مكعّبات الشبكة الـ 3D بتترتّب قدامك لحظة بلحظة!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "Playfair strips spaces and combines J with I. The key has {{keyLength}} letters.",
+        "ar": "بلايفير بتشيل المسافات وتدمج J مع I. كلمة المفتاح هنا طولها {{keyLength}} حروف."
+      },
+      {
+        "en": "The keyword starts with '{{keyFirst}}' and ends with '{{keyLast}}'.",
+        "ar": "الكلمة بتبدأ بحرف '{{keyFirst}}' وبتنتهي بحرف '{{keyLast}}'."
+      },
+      {
+        "en": "Enter keyword '{{key}}' and decode the 5×5 grid!",
+        "ar": "اكتب المفتاح '{{key}}' واضغط فك الشيفرة وهتظهر الرسالة كاملة!"
+      }
+    ]
+  },
+  {
+    "id": "m5",
+    "order": 5,
+    "cipherId": "hill",
+    "difficulty": 3,
+    "rounds": 3,
+    "timerSeconds": 120,
+    "basePoints": 220,
+    "title": {
+      "en": "Level 5: Matrix Core",
+      "ar": "المستوى 5: قفل المصفوفة"
+    },
+    "subtitle": {
+      "en": "Hill Cipher (2×2)",
+      "ar": "شيفرة هيل (مصفوفة 2×2)"
+    },
+    "brief": {
+      "en": "Align the invertible 3D 2×2 matrix key mod 26 and breach Eve's math vault.",
+      "ar": "اظبط أرقام مصفوفة 2×2 القابلة للعكس (mod 26) واخترق خزنة الرياضيات!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "Linear algebra time! Hill multiplies letter pairs by a secret 2×2 matrix modulo 26.",
+          "ar": "جه وقت الجبر الخطي! شيفرة هيل بتضرب أزواج الحروف في مصفوفة 2×2 سرية بباقي القسمة على 26!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "Hope you didn't skip math class! One wrong number and the whole matrix refuses to invert!",
+          "ar": "يا رب تكون كنت بتحضر محاضرات الرياضة! رقم واحد غلط والمصفوفة كلها ترفض تتفك!"
+        }
+      },
+      {
+        "speaker": "pixel",
+        "text": {
+          "en": "Enter 4 comma-separated numbers like a,b,c,d — the 3D matrix core checks invertibility live!",
+          "ar": "اكتب 4 أرقام بينهم فاصلة بالشكل a,b,c,d — ومكعّب المصفوفة الـ 3D هيقولك فوراً لو قابلة للعكس!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "Format the 2×2 key matrix as 4 integers: a,b,c,d (row 1 then row 2).",
+        "ar": "اكتب المصفوفة كأربع أرقام مفصولة بفاصلة: a,b,c,d (الصف الأول ثم الثاني)."
+      },
+      {
+        "en": "The top row of this round's matrix is {{row1}}.",
+        "ar": "الصف الأول من المصفوفة في الجولة دي هو: {{row1}}."
+      },
+      {
+        "en": "Use the exact invertible matrix {{matrixText}} to decrypt!",
+        "ar": "حط المصفوفة {{matrixText}} واضغط فك الشيفرة عشان تكسب الجولة!"
+      }
+    ]
+  },
+  {
+    "id": "m6",
+    "order": 6,
+    "cipherId": "rsa",
+    "difficulty": 3,
+    "rounds": 3,
+    "timerSeconds": 120,
+    "basePoints": 260,
+    "title": {
+      "en": "Level 6: Final Boss — RSA",
+      "ar": "المستوى 6: المواجهة الأخيرة — RSA"
+    },
+    "subtitle": {
+      "en": "Small RSA Factoring",
+      "ar": "كسر مفاتيح RSA الصغيرة"
+    },
+    "brief": {
+      "en": "Factor Eve's toy public modulus n, recover private exponent d, and beat her once and for all!",
+      "ar": "حلّل الرقم العام n الصغير، طلع المفتاح الخاص d، واهزم إيف في المواجهة النهائية!"
+    },
+    "dialogue": [
+      {
+        "speaker": "chief",
+        "text": {
+          "en": "This is it, Agent! Eve made a fatal mistake: she picked tiny primes for her RSA lock!",
+          "ar": "دي اللحظة الحاسمة يا بطل! إيف غلطت غلطة عمرها واختارت أعداد أولية صغيرة لقفل الـ RSA!"
+        }
+      },
+      {
+        "speaker": "eve",
+        "text": {
+          "en": "No way you'll factor my modulus and compute d in time! Bring it on!",
+          "ar": "مستحيل تلحق تحلّل الرقم وتحسب الأس الخاص d قبل ما الوقت يخلص! وريني نفسك!"
+        }
+      },
+      {
+        "speaker": "pixel",
+        "text": {
+          "en": "Factor n = p × q, compute φ(n) = (p−1)(q−1), then find d where (e × d) mod φ(n) = 1!",
+          "ar": "حلّل n لـ p × q، واحسب φ(n) = (p−1)(q−1)، وبعدها طلع d بحيث يكون (e × d) mod φ(n) = 1!"
+        }
+      }
+    ],
+    "hints": [
+      {
+        "en": "Factor n = {{n}} into two prime numbers p and q.",
+        "ar": "فكّك الرقم العام n = {{n}} لحاصل ضرب عددين أوليين p و q."
+      },
+      {
+        "en": "Here p = {{p}}, q = {{q}}, so φ(n) = {{phi}}.",
+        "ar": "الأعداد الأولية هي p = {{p}} و q = {{q}}، إذن φ(n) = {{phi}}."
+      },
+      {
+        "en": "Enter private exponent d = {{d}} to decrypt Eve's final vault!",
+        "ar": "اكتب الأس الخاص d = {{d}} وهتفك تشفير الخزنة النهائية وتكسب إيف!"
+      }
+    ]
+  }
+]

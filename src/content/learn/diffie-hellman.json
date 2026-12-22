@@ -1,0 +1,31 @@
+{
+  "story": "Introduced by Whitfield Diffie and Martin Hellman in 1976 (and earlier discovered privately at GCHQ), Diffie-Hellman showed that two people can agree on the exact same secret number while everyone listens to their conversation.",
+  "simpleExplanation": "Think of mixing paint! You and a friend agree on yellow paint in public. Each of you adds your own secret color, swaps the mixed buckets in public, then adds your own secret color again—you both end up with the exact same final shade!",
+  "steps": [
+    "Agree publicly on a prime modulus p and a generator g (where 1 < g < p).",
+    "Alice picks private secret a and sends public value A = gᵃ mod p.",
+    "Bob picks private secret b and sends public value B = gᵇ mod p.",
+    "Alice computes Bᵃ mod p and Bob computes Aᵇ mod p—both arrive at gᵃᵇ mod p."
+  ],
+  "example": {
+    "headers": ["Step", "Formula (p=23, g=5, a=6, b=15)", "Value"],
+    "rows": [
+      ["Alice public", "A = 5⁶ mod 23", "8"],
+      ["Bob public", "B = 5¹⁵ mod 23", "19"],
+      ["Alice secret", "s = 19⁶ mod 23", "2"],
+      ["Bob secret", "s = 8¹⁵ mod 23", "2"]
+    ]
+  },
+  "strengths": [
+    "Enables forward secrecy: fresh session keys can be negotiated for every connection.",
+    "Private secrets a and b never cross the network."
+  ],
+  "weaknesses": [
+    "Key agreement alone does not authenticate who you are talking to (vulnerable to man-in-the-middle without signatures/certificates).",
+    "Small demo numbers are trivially solved—real systems use huge primes or elliptic curves (ECDH)."
+  ],
+  "uses": [
+    "TLS 1.3 key exchange, SSH tunnels, Signal messaging protocol, and VPNs.",
+    "Establishing shared symmetric keys for AES-GCM."
+  ]
+}

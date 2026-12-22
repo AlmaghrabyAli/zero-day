@@ -1,0 +1,28 @@
+{
+  "story": "Selected by NIST in 2001 after an open global competition, the Rijndael cipher became the Advanced Encryption Standard (AES). It secures HTTPS traffic, encrypted drives, messaging apps, and government data worldwide.",
+  "simpleExplanation": "AES turns your password into a super-strong digital key, mixes your message inside a 4×4 byte grid many times, and in GCM mode adds a tamper-proof wax seal so anyone trying to change even one bit gets caught immediately!",
+  "steps": [
+    "Derive a 128-bit or 256-bit key from your password using PBKDF2-SHA-256 with a random 16-byte salt and 600,000 iterations.",
+    "Generate a fresh random IV (12 bytes for AES-GCM, 16 bytes for AES-CBC) via crypto.getRandomValues.",
+    "Encrypt UTF-8 message bytes using the browser's built-in Web Crypto API.",
+    "Pack salt + IV + ciphertext (plus authentication tag in GCM) into Base64."
+  ],
+  "example": {
+    "headers": ["Key (AES-128 FIPS-197)", "Plaintext block", "Ciphertext block"],
+    "rows": [
+      ["000102030405060708090a0b0c0d0e0f", "00112233445566778899aabbccddeeff", "69c4e0d86a7b0430d8cdb78070b4c55a"]
+    ]
+  },
+  "strengths": [
+    "Battle-tested globally with huge key spaces (2¹²⁸ or 2²⁵⁶).",
+    "AES-GCM provides authenticated encryption: confidentiality AND tamper detection."
+  ],
+  "weaknesses": [
+    "Security depends heavily on password strength, unique IVs/salts, and safe key storage.",
+    "AES-CBC (available under Advanced) does NOT detect ciphertext tampering by itself."
+  ],
+  "uses": [
+    "TLS/HTTPS web encryption, disk encryption, VPNs, and password vaults.",
+    "Protecting sensitive user files and messages when used with strong authenticated modes like GCM."
+  ]
+}

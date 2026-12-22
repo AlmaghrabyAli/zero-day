@@ -1,0 +1,6 @@
+{
+  "name": "Zero Day",
+  "description": "A frontend-only educational cryptography web app featuring 14 real algorithms, visualizers, lessons, quizzes, Attack Lab, Secret Chat simulation, and a spy mission game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

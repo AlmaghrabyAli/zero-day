@@ -1,0 +1,34 @@
+{
+  "story": "Monoalphabetic substitution replaces each letter of the alphabet with one fixed replacement letter from a scrambled 26-letter alphabet. There are 26! (about 4.03 × 10²⁶) possible alphabets, which makes trying every key impossible by hand. Yet it is still weak because the letter frequencies of the original language remain visible in the ciphertext. The Caesar cipher is a special case of monoalphabetic substitution where the replacement alphabet is simply shifted.",
+  "simpleExplanation": "Imagine giving every letter A to Z a secret sticker partner from a mixed-up alphabet. Every time you write A, it always gets the same sticker; every time you write E, it always gets E's sticker. Even though there are trillions of ways to mix the stickers, the most common letters in your language still show up most often!",
+  "steps": [
+    "Choose a keyword with letters only (A–Z, 1 to 26 letters), or enter a custom 26-letter permutation in Advanced.",
+    "Build the substitution alphabet by removing repeated letters from the keyword and appending the remaining letters A–Z in order (for example, ZEBRAS becomes ZEBRASCDFGHIJKLMNOPQTUVWXY).",
+    "Replace each letter in your message using its matching position in the substitution alphabet (or look it up in reverse to decrypt).",
+    "Preserve uppercase/lowercase and leave spaces, digits, punctuation, Arabic text, and emoji unchanged."
+  ],
+  "example": {
+    "headers": ["Plain", "A–Z Index", "Cipher (ZEBRAS)", "Case kept"],
+    "rows": [
+      ["f", "5", "S", "s"],
+      ["l", "11", "I", "i"],
+      ["e", "4", "A", "a"],
+      ["e", "4", "A", "a"],
+      ["a", "0", "Z", "z"]
+    ]
+  },
+  "strengths": [
+    "Huge keyspace of 26! (roughly 4.03 × 10²⁶) possible substitution alphabets prevents simple brute force.",
+    "Easy to remember when the alphabet is built from a keyword.",
+    "Includes the Caesar cipher as a simple special case."
+  ],
+  "weaknesses": [
+    "Preserves the exact letter frequencies of the plaintext language because each letter always maps to the same substitute.",
+    "Common short words, repeated letters, and punctuation patterns stay visible if preserved.",
+    "Completely unsuitable for protecting real secrets."
+  ],
+  "uses": [
+    "Teaching monoalphabetic substitution and why a huge keyspace alone does not guarantee security.",
+    "Classic puzzle games such as newspaper cryptograms."
+  ]
+}

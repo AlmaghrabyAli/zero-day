@@ -1,0 +1,30 @@
+{
+  "story": "An ancient transposition technique where letters are not changed at all—instead, they are rearranged along a diagonal zigzag across horizontal 'rails' like a wooden fence.",
+  "simpleExplanation": "Write your message going down and up like a bouncing ball across a few rows. Then read each row straight across from top to bottom to scramble the order!",
+  "steps": [
+    "Choose the number of rails (2 to 10, no greater than the text length).",
+    "Place characters one by one down from rail 0 to rail (r−1), then bounce back up repeatedly.",
+    "Encrypt by reading all characters from row 0, then row 1, down to the last row.",
+    "Decrypt by rebuilding the zigzag lengths, refilling each row, and reading along the diagonal path."
+  ],
+  "example": {
+    "headers": ["Rail", "Characters (3 rails on WEAREDISCOVEREDFLEEATONCE)"],
+    "rows": [
+      ["Rail 1", "W . . . E . . . C . . . R . . . L . . . T . . . E  → WECRLTE"],
+      ["Rail 2", ". E . R . D . S . O . E . E . F . E . A . O . C .  → ERDSOEEFEAOC"],
+      ["Rail 3", ". . A . . . I . . . V . . . D . . . E . . . N . .  → AIVDEN"]
+    ]
+  },
+  "strengths": [
+    "Works cleanly on any Unicode character sequence, including spaces, Arabic, and emoji.",
+    "Clearly demonstrates transposition (reordering) versus substitution (replacing)."
+  ],
+  "weaknesses": [
+    "Only 9 possible rail counts exist in the range 2–10—trivial to brute-force.",
+    "Exact letter frequencies remain identical to the original message."
+  ],
+  "uses": [
+    "Teaching the permutation principle used inside modern block ciphers.",
+    "Simple puzzles and introductory cryptography labs."
+  ]
+}

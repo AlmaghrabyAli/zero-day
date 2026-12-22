@@ -1,0 +1,28 @@
+{
+  "story": "Adopted as a U.S. federal standard in 1977 based on IBM's Lucifer cipher, DES dominated banking and enterprise encryption for over two decades until its 56-bit key became too small to resist specialized cracking machines.",
+  "simpleExplanation": "DES chops your message into 8-byte blocks and scrambles each half 16 times using a secret mixer. It was awesome in the 1970s, but today's computers can guess its small key way too fast!",
+  "steps": [
+    "Accept an exact 8-byte key (8 UTF-8 characters or 16 hex digits) and generate 16 48-bit round subkeys via PC-1, shifts, and PC-2.",
+    "Pad plaintext with PKCS#7 to multiples of 8 bytes and prepend a fresh random 8-byte IV for CBC mode.",
+    "Apply Initial Permutation (IP), run 16 Feistel rounds (expand E, XOR subkey, S-box substitution, P permutation), swap halves, and apply Final Permutation (FP).",
+    "Output the IV + ciphertext encoded as Base64 (or Hex)."
+  ],
+  "example": {
+    "headers": ["Key (hex)", "Plaintext block (hex)", "Ciphertext block (hex)"],
+    "rows": [
+      ["133457799BBCDFF1", "0123456789ABCDEF", "85E813540F0AB405"]
+    ]
+  },
+  "strengths": [
+    "Classic Feistel network blueprint—decryption uses the exact same circuit with reversed subkeys.",
+    "S-boxes introduced carefully engineered resistance to differential cryptanalysis."
+  ],
+  "weaknesses": [
+    "Effective key length is only 56 bits (~7.2 × 10¹⁶ keys), which modern hardware can brute-force in hours.",
+    "64-bit block size is vulnerable to birthday attacks (Sweet32) on large datasets."
+  ],
+  "uses": [
+    "Legacy education and understanding how Feistel block ciphers work.",
+    "Replaced in real systems by AES-128 and AES-256."
+  ]
+}

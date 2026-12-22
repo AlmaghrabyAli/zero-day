@@ -1,0 +1,32 @@
+{
+  "story": "Named after Julius Caesar, who shifted military messages by three letters in the Latin alphabet around 50 BCE so casual messengers could not read his orders. It is a simple monoalphabetic substitution cipher—each letter always maps to one fixed replacement letter.",
+  "simpleExplanation": "Imagine lining up two alphabet rings. Turn one ring forward by a secret number, like 3. Every A turns into D, every B turns into E, and the end wraps back around to the start!",
+  "steps": [
+    "Pick a secret shift number between 1 and 25.",
+    "Convert each English letter A–Z to a number from 0 to 25.",
+    "Add the shift number (or subtract it to decrypt) and wrap around modulo 26.",
+    "Keep letter case intact and leave spaces, digits, punctuation, Arabic text, and emoji untouched."
+  ],
+  "example": {
+    "headers": ["Input", "Index", "Shift (+3)", "Wrapped (mod 26)", "Output"],
+    "rows": [
+      ["H", "7", "10", "10", "K"],
+      ["E", "4", "7", "7", "H"],
+      ["L", "11", "14", "14", "O"],
+      ["L", "11", "14", "14", "O"],
+      ["O", "14", "17", "17", "R"]
+    ]
+  },
+  "strengths": [
+    "Very easy to explain, visualize, and compute by hand.",
+    "Teaches modular wrap-around arithmetic—a core idea behind modern cryptography."
+  ],
+  "weaknesses": [
+    "Only 25 non-trivial keys exist, so anyone can try them all in a second.",
+    "Preserves letter frequencies, making it trivial to break with frequency analysis."
+  ],
+  "uses": [
+    "Historical learning and classroom introductions to encryption.",
+    "Simple obfuscation games like ROT13 (shift 13)."
+  ]
+}

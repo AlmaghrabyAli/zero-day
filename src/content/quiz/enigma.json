@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Why does Enigma use the exact same settings to both encrypt and decrypt?",
+    "options": [
+      "It is a hash function",
+      "The reflector sends the signal back along the inverse path (it is reciprocal)",
+      "It skips the rotors on decrypt",
+      "The plugboard reverses the whole message"
+    ],
+    "correctIndex": 1,
+    "explanation": "If A lights up G at a given rotor state, pressing G at that same state lights up A."
+  },
+  {
+    "question": "What major cryptographic flaw did the Enigma reflector introduce?",
+    "options": [
+      "It slowed typing down",
+      "No letter could ever encrypt to itself",
+      "It required a password longer than 16 bytes",
+      "It only worked on vowels"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bletchley Park cryptanalysts used this impossibility to eliminate huge numbers of candidate daily settings."
+  },
+  {
+    "question": "What happens to the rotors when you type a space or number on Enigma in Zero Day?",
+    "options": [
+      "All three rotors spin randomly",
+      "Non-letters pass through unchanged and do not step the rotors",
+      "The rotors reset to AAA",
+      "The plugboard disconnects"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only A–Z letters pass through the electrical rotor path and advance the stepping mechanism."
+  },
+  {
+    "question": "With Rotors I-II-III, Reflector B, start positions AAA, and no plugboard, what does \"AAAAA\" encrypt to?",
+    "options": ["KHOOR", "BDZGO", "HIAT", "EQNVZ"],
+    "correctIndex": 1,
+    "explanation": "This is the classic known-answer test vector verifying wiring and stepping."
+  }
+]

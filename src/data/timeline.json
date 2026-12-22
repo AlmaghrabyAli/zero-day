@@ -1,0 +1,146 @@
+[
+  {
+    "id": "caesar-epoch",
+    "year": "50 BCE",
+    "algorithmId": "caesar",
+    "era": "ancient",
+    "title": {
+      "en": "Caesar Shift Cipher",
+      "ar": "شيفرة قيصر للإزاحة"
+    },
+    "summary": {
+      "en": "Julius Caesar protected military dispatches by shifting each Latin letter forward by three places.",
+      "ar": "استخدم يوليوس قيصر إزاحة كل حرف لاتيني ثلاث خانات للأمام لحماية الرسائل العسكرية."
+    },
+    "detail": {
+      "en": "A monoalphabetic substitution cipher with only 25 possible keys. While effective against casual readers in ancient Rome, it falls instantly to brute-force testing or frequency analysis today.",
+      "ar": "تعتمد على استبدال أحادي الأبجدية بـ 25 مفتاحاً محتملاً فقط. كانت مفيدة قديماً، لكنها تنهار اليوم فوراً أمام القوة الغاشمة أو تحليل التكرار."
+    }
+  },
+  {
+    "id": "vigenere-epoch",
+    "year": "1553",
+    "algorithmId": "vigenere",
+    "era": "renaissance",
+    "title": {
+      "en": "Vigenere Polyalphabetic Cipher",
+      "ar": "شيفرة فيجنير متعددة الأبجديات"
+    },
+    "summary": {
+      "en": "Giovan Battista Bellaso described a repeating-keyword cipher later attributed to Blaise de Vigenere.",
+      "ar": "وصفها بيلّاسو ونُسبت لاحقاً إلى بليز دي فيجنير، وتستخدم كلمة مفتاح متكررة لتبديل مقدار الإزاحة."
+    },
+    "detail": {
+      "en": "By varying the shift across letters, Vigenere resisted simple frequency analysis and was nicknamed 'le chiffre indéchiffrable' for three centuries until Kasiski examination exposed repeating key lengths.",
+      "ar": "قاومت تحليل التكرار البسيط لثلاثة قرون قبل أن يكشف فحص كاسيسكي طول المفتاح المتكرر."
+    }
+  },
+  {
+    "id": "playfair-epoch",
+    "year": "1854",
+    "algorithmId": "playfair",
+    "era": "industrial",
+    "title": {
+      "en": "Playfair Digraph Cipher",
+      "ar": "شيفرة بلايفير للأزواج"
+    },
+    "summary": {
+      "en": "Invented by Charles Wheatstone and promoted by Lord Playfair to encrypt pairs of letters using a 5×5 grid.",
+      "ar": "ابتكرها تشارلز ويتستون وروّج لها اللورد بلايفير لتشفير أزواج من الحروف عبر شبكة 5×5."
+    },
+    "detail": {
+      "en": "Encrypting digraphs (two letters at a time) hid single-letter frequencies and made field encryption practical with pencil and paper during wartime.",
+      "ar": "أدى تشفير حرفين معاً إلى إخفاء تكرار الحروف المفردة وجعلها عملية للاستخدام الميداني بالقلم والورق."
+    }
+  },
+  {
+    "id": "enigma-epoch",
+    "year": "1918–1945",
+    "algorithmId": "enigma",
+    "era": "modern-early",
+    "title": {
+      "en": "Enigma Rotor Machine",
+      "ar": "آلة التشفير الدوّارة إنيغما"
+    },
+    "summary": {
+      "en": "An electro-mechanical rotor cipher machine whose daily wiring changes defeated manual attacks.",
+      "ar": "آلة تشفير كهروميكانيكية ذات دوّارات تتغير إعداداتها يومياً لتوليد شيفرات معقدة."
+    },
+    "detail": {
+      "en": "Polish cryptanalysts and later the Bletchley Park team led by Alan Turing exploited the machine's flaw—no letter could ever encrypt to itself—plus predictable message formats to break Enigma.",
+      "ar": "استغل محللو الشيفرات البولنديون وفريق بليتشلي بارك بقيادة آلان تورنغ نقطة ضعف جوهرية فيها، وهي استحالة تشفير أي حرف إلى نفسه."
+    }
+  },
+  {
+    "id": "dh-epoch",
+    "year": "1976",
+    "algorithmId": "diffie-hellman",
+    "era": "public-key",
+    "title": {
+      "en": "Diffie-Hellman Key Exchange",
+      "ar": "تبادل مفاتيح ديفي-هيلمان"
+    },
+    "summary": {
+      "en": "Whitfield Diffie and Martin Hellman showed how two strangers can agree on a secret key over a public channel.",
+      "ar": "أثبت ديفي وهيلمان إمكانية اتفاق طرفين على سر مشترك عبر قناة اتصال عامة دون إرسال المفتاح نفسه."
+    },
+    "detail": {
+      "en": "By relying on modular exponentiation—easy to compute forward, hard to reverse—key exchange solved one of cryptography's oldest distribution problems and powers modern TLS connections.",
+      "ar": "يعتمد على الأس المعياري السهل حساباً والصعب عكساً، وهو حجر أساس في اتصالات TLS الحديثة."
+    }
+  },
+  {
+    "id": "des-epoch",
+    "year": "1977",
+    "algorithmId": "des",
+    "era": "computing",
+    "title": {
+      "en": "Data Encryption Standard (DES)",
+      "ar": "معيار تشفير البيانات (DES)"
+    },
+    "summary": {
+      "en": "IBM's Lucifer design became the first widely adopted federal symmetric encryption standard.",
+      "ar": "أصبح أول معيار حكومي واسع الانتشار للتشفير المتماثل في عصر الحوسبة المبكر."
+    },
+    "detail": {
+      "en": "DES used a 16-round Feistel network on 64-bit blocks, but its 56-bit effective key size eventually became small enough for specialized hardware to brute-force in under a day.",
+      "ar": "يعتمد على 16 جولة فايستل لكتل بطول 64 بت، لكن مفتاحه بطول 56 بت أصبح قابلاً للكسر بالقوة الغاشمة."
+    }
+  },
+  {
+    "id": "rsa-epoch",
+    "year": "1977",
+    "algorithmId": "rsa",
+    "era": "public-key",
+    "title": {
+      "en": "RSA Public-Key Cryptosystem",
+      "ar": "نظام التشفير بالمفتاح العام RSA"
+    },
+    "summary": {
+      "en": "Rivest, Shamir, and Adleman introduced practical asymmetric encryption and digital signatures.",
+      "ar": "قدّم ريفست وشامير وأدلمان أول نظام عملي للتشفير غير المتماثل والتوقيعات الرقمية."
+    },
+    "detail": {
+      "en": "RSA's security rests on the difficulty of factoring the product of two huge prime numbers. Real systems use 2048-bit or larger keys with OAEP padding.",
+      "ar": "يستمد أمانه من صعوبة تحليل حاصل ضرب عددين أوليين ضخمين. تستخدم الأنظمة الحقيقية مفاتيح 2048 بت أو أكبر مع حشوة OAEP."
+    }
+  },
+  {
+    "id": "aes-sha-epoch",
+    "year": "2001",
+    "algorithmId": "aes",
+    "era": "modern",
+    "title": {
+      "en": "AES & SHA-256 Era",
+      "ar": "عصر AES و SHA-256"
+    },
+    "summary": {
+      "en": "Rijndael was standardized as AES to replace DES, paired alongside NIST's SHA-2 hash family.",
+      "ar": "اعتُمدت خوارزمية Rijndael كمعيار AES بدلاً من DES، إلى جانب عائلة التجزئة SHA-2."
+    },
+    "detail": {
+      "en": "Modern applications combine AES-GCM (authenticated encryption with 128/256-bit keys) with SHA-256 one-way fingerprints and strong key derivation like PBKDF2 to keep data confidential and intact.",
+      "ar": "تجمع التطبيقات الحديثة بين AES-GCM للتشفير الموثّق مع بصمات SHA-256 أحادية الاتجاه واشتقاق مفاتيح قوي مثل PBKDF2."
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "question": "What is Diffie-Hellman used for?",
+    "options": [
+      "Encrypting large movie files directly",
+      "Allowing two parties to agree on a shared secret over a public channel",
+      "Hashing passwords",
+      "Compressing images"
+    ],
+    "correctIndex": 1,
+    "explanation": "Diffie-Hellman is a key-agreement protocol—not an encryption cipher by itself."
+  },
+  {
+    "question": "In Diffie-Hellman, which values are NEVER sent over the public network?",
+    "options": ["p and g", "A and B", "Alice's secret a and Bob's secret b", "Nothing is kept secret"],
+    "correctIndex": 2,
+    "explanation": "Only the public values p, g, A, and B travel over the wire; secrets a and b stay private."
+  },
+  {
+    "question": "With p=23, g=5, Alice secret a=6 (A=8), and Bob secret b=15 (B=19), what is the shared secret?",
+    "options": ["2", "8", "19", "23"],
+    "correctIndex": 0,
+    "explanation": "Both B^a mod p = 19^6 mod 23 and A^b mod p = 8^15 mod 23 equal 2."
+  },
+  {
+    "question": "Why does unauthenticated Diffie-Hellman need signatures or certificates in real systems like TLS?",
+    "options": [
+      "To prevent a man-in-the-middle attacker from impersonating Alice and Bob",
+      "To increase the alphabet size",
+      "To replace p with a composite number",
+      "To allow Base64 output"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without authentication, an attacker can intercept and perform separate exchanges with each side."
+  }
+]

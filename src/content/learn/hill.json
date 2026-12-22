@@ -1,0 +1,29 @@
+{
+  "story": "Published by mathematician Lester S. Hill in 1929, the Hill cipher brought linear algebra into cryptography by encrypting blocks of letters simultaneously through matrix multiplication modulo 26.",
+  "simpleExplanation": "Turn letters into numbers and pack them into small groups of 2 or 3. Multiply each group by a secret grid of numbers, then wrap the answers around 26 to get new scrambled letters!",
+  "steps": [
+    "Pick a 2×2 or 3×3 integer key matrix whose determinant is coprime with 26 (invertible mod 26).",
+    "Normalize plaintext to uppercase A–Z and pad with trailing X characters to match the block size.",
+    "Multiply the key matrix by each plaintext vector mod 26 to encrypt.",
+    "Decrypt by multiplying each ciphertext vector by the modular inverse matrix mod 26."
+  ],
+  "example": {
+    "headers": ["Block", "Vector", "Matrix [[3,3],[2,5]] × v mod 26", "Output"],
+    "rows": [
+      ["HE", "[7, 4]", "[33, 34] mod 26 = [7, 8]", "HI"],
+      ["LP", "[11, 15]", "[78, 97] mod 26 = [0, 19]", "AT"]
+    ]
+  },
+  "strengths": [
+    "Strong diffusion across block letters compared to single-letter ciphers.",
+    "Introduces invertibility and modular arithmetic over matrices."
+  ],
+  "weaknesses": [
+    "Completely vulnerable to known-plaintext attacks using linear algebra.",
+    "Not every matrix is invertible mod 26 (determinant cannot be divisible by 2 or 13)."
+  ],
+  "uses": [
+    "University courses connecting linear algebra with information security.",
+    "Understanding diffusion layers in modern ciphers like AES MixColumns."
+  ]
+}

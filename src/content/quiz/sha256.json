@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Why is SHA-256 labeled \"Not Encryption\" in Zero Day?",
+    "options": [
+      "It is a one-way cryptographic hash with no key and no decrypt function",
+      "It is broken like Caesar",
+      "It only works on English letters",
+      "It requires a secret shift number"
+    ],
+    "correctIndex": 0,
+    "explanation": "You cannot reverse a SHA-256 digest back into the original message."
+  },
+  {
+    "question": "How long is every SHA-256 output in hexadecimal characters?",
+    "options": ["16 characters", "32 characters", "64 characters", "Depends on input length"],
+    "correctIndex": 2,
+    "explanation": "SHA-256 always outputs 256 bits = 32 bytes = 64 hex characters."
+  },
+  {
+    "question": "What is the \"avalanche effect\" in SHA-256?",
+    "options": [
+      "Longer inputs produce shorter hashes",
+      "A tiny 1-character change flips roughly half of the 256 output bits unpredictably",
+      "Typing the same text twice gives different hashes",
+      "Hashes become all zeros"
+    ],
+    "correctIndex": 1,
+    "explanation": "Strong diffusion prevents attackers from guessing input similarity from hash similarity."
+  },
+  {
+    "question": "What is the SHA-256 hash of the empty string \"\"?",
+    "options": [
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "Invalid input error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every SHA-256 implementation is verified against the standard empty-string and \"abc\" vectors."
+  }
+]

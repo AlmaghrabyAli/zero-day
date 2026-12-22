@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What mathematical operation powers the Hill cipher?",
+    "options": [
+      "Matrix multiplication modulo 26",
+      "Prime factorization",
+      "Zigzag row transposition",
+      "SHA-256 bit shifting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hill groups letters into vectors and multiplies by an integer key matrix mod 26."
+  },
+  {
+    "question": "When is a Hill key matrix valid for decryption?",
+    "options": [
+      "Whenever all entries are positive",
+      "When its determinant is coprime with 26 (invertible mod 26)",
+      "When its determinant is 0",
+      "When it contains only prime numbers"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the determinant shares a factor with 26 (2 or 13), the inverse matrix mod 26 does not exist."
+  },
+  {
+    "question": "What happens when the normalized text length is not a multiple of the matrix size?",
+    "options": [
+      "Extra letters are deleted",
+      "It is padded with trailing X letters",
+      "The matrix shrinks automatically",
+      "It uses Base64"
+    ],
+    "correctIndex": 1,
+    "explanation": "Padding with X ensures every vector matches the 2×2 or 3×3 matrix dimensions."
+  },
+  {
+    "question": "Which attack easily breaks the Hill cipher?",
+    "options": [
+      "Known-plaintext attack using linear algebra",
+      "Testing only 3 rails",
+      "Turning off the plugboard",
+      "Deleting the IV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because Hill is purely linear mod 26, a small set of plaintext/ciphertext pairs reveals the key matrix."
+  }
+]

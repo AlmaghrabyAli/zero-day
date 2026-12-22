@@ -1,0 +1,19 @@
+/**
+ * Shared crypto configuration constants.
+ * PBKDF2 iterations: 600,000 (OWASP recommended baseline for PBKDF2-HMAC-SHA256).
+ */
+export const CRYPTO_CONFIG = Object.freeze({
+  PBKDF2_ITERATIONS: 600000,
+  AES_SALT_BYTES: 16,
+  AES_GCM_IV_BYTES: 12,
+  AES_CBC_IV_BYTES: 16,
+  AES_DEFAULT_BITS: 256,
+  AES_ALLOWED_BITS: Object.freeze([128, 256]),
+  DES_BLOCK_BYTES: 8,
+  DES_KEY_BYTES: 8,
+  RSA_OAEP_MODULUS_LENGTH: 2048,
+  RSA_OAEP_MAX_BYTES: 190,
+  MAX_INPUT_LENGTH: 10000,
+  ENIGMA_MAX_PLUG_PAIRS: 10,
+  RSA_FACTOR_MAX_N: 1000000000000n, // 10^12
+});

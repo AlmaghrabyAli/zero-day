@@ -1,0 +1,41 @@
+[
+  {
+    "question": "What makes Vigenere a polyalphabetic cipher?",
+    "options": [
+      "It uses a different shift determined by a repeating keyword",
+      "It only uses numbers",
+      "It splits messages into 5×5 squares",
+      "It hashes the message with SHA-256"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each keyword letter chooses a shift from 0 (A) to 25 (Z) for the corresponding plaintext letter."
+  },
+  {
+    "question": "When encrypting \"A B\" with a Vigenere keyword, how does the key index advance?",
+    "options": [
+      "On every character including spaces",
+      "Only on Latin letters A–Z / a–z",
+      "Every two letters",
+      "It never advances"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-letters pass through unchanged without consuming a keyword letter."
+  },
+  {
+    "question": "What is the main weakness of a repeating-key Vigenere cipher?",
+    "options": [
+      "It cannot be decrypted",
+      "It creates periodic patterns that reveal the key length",
+      "It requires huge prime numbers",
+      "It only works with 3-letter keywords"
+    ],
+    "correctIndex": 1,
+    "explanation": "Once the repeating key length k is found, the ciphertext breaks into k separate Caesar ciphers."
+  },
+  {
+    "question": "Encrypting \"ATTACKATDAWN\" with keyword \"LEMON\" starts with which ciphertext letters?",
+    "options": ["KHOOR", "LXFOP", "EQNVZ", "BDZGO"],
+    "correctIndex": 1,
+    "explanation": "A+L=L, T+E=X, T+M=F, A+O=O, C+N=P → LXFOPVEFRNHR."
+  }
+]

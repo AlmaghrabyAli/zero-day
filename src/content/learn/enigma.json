@@ -1,0 +1,32 @@
+{
+  "story": "Developed by Arthur Scherbius around 1918, the Enigma machine protected military radio traffic with spinning wired rotors. Polish mathematicians and Bletchley Park cryptanalysts led by Alan Turing broke it, reshaping history and modern computing.",
+  "simpleExplanation": "Every time you press a key on Enigma, little spinning wheels click forward and scramble the electrical path inside. That means typing the same letter 'A' five times gives five completely different glowing letters!",
+  "steps": [
+    "Choose the order of three rotors (I, II, III) and their starting letters (A–Z). Reflector B is fixed and ring settings stay at A.",
+    "Optionally swap up to 10 pairs of letters on the plugboard.",
+    "For each letter, step the rotors first (right always steps; middle steps on right's notch or its own double-step notch; left steps on middle's notch).",
+    "Send the signal through Plugboard → Right → Middle → Left → Reflector B → Left → Middle → Right → Plugboard to light the lamp. Same settings encrypt and decrypt."
+  ],
+  "example": {
+    "headers": ["Key #", "Input", "Rotor Pos (I-II-III)", "Output"],
+    "rows": [
+      ["1", "A", "AAB", "B"],
+      ["2", "A", "AAC", "D"],
+      ["3", "A", "AAD", "Z"],
+      ["4", "A", "AAE", "G"],
+      ["5", "A", "AAF", "O"]
+    ]
+  },
+  "strengths": [
+    "Polyalphabetic period of thousands of letters—massively stronger than hand ciphers.",
+    "Reciprocal design simplified field operation: the exact same setup encrypted and decrypted."
+  ],
+  "weaknesses": [
+    "Because of the reflector, no letter can ever encrypt to itself—a fatal flaw exploited at Bletchley Park.",
+    "Human habits (predictable weather reports and reused daily keys) sped up breaking it."
+  ],
+  "uses": [
+    "Historic World War II naval, air, and army communications.",
+    "Interactive museum and classroom demonstrations of rotor cryptography and cryptanalysis."
+  ]
+}

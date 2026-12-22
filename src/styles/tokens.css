@@ -1,0 +1,186 @@
+/* Zero Day — Visual Identity Tokens matched to the Zero Day Logo
+ * Midnight abyssal navy · Brushed silver-white · Electric sky-cyan · Royal cobalt
+ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Palette — Dark (matches logo deep abyssal navy canvas & brushed silver/azure marks) */
+  --color-bg: #050b14;
+  --color-surface: #0b1423;
+  --color-surface-raised: #111f35;
+  --color-surface-inset: #040810;
+  --color-border: #1d314d;
+  --color-border-subtle: rgba(148, 184, 224, 0.14);
+  --color-text: #edf4fc;
+  --color-text-muted: #93acc9;
+  --color-primary: #29bdf8;
+  --color-primary-hover: #67d4fc;
+  --color-on-primary: #04101c;
+  --color-accent: #3b82f6;
+
+  /* Logo-matched gradient tokens */
+  --grad-brand-start: #0ea5e9;
+  --grad-brand-mid: #38bdf8;
+  --grad-brand-end: #22d3ee;
+  --grad-btn-primary: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 55%, #22d3ee 100%);
+  --grad-btn-primary-hover: linear-gradient(135deg, #38bdf8 0%, #5fd0fb 55%, #5ce1f6 100%);
+  --color-logo-frame-bg: transparent;
+  --color-logo-frame-border: transparent;
+
+  /* Atmospheric grid, flowing ribbon glow & bevel highlights */
+  --color-grid-line: rgba(56, 189, 248, 0.055);
+  --color-bevel-top: rgba(200, 232, 255, 0.06);
+  --color-glow-primary: rgba(14, 165, 233, 0.24);
+  --color-glow-accent: rgba(37, 99, 235, 0.18);
+  --color-wave-glow-1: rgba(2, 132, 199, 0.16);
+  --color-wave-glow-2: rgba(29, 78, 216, 0.13);
+  --color-trace-line: rgba(56, 189, 248, 0.5);
+
+  /* Status Colors — Dark (always paired with icon/shape + text) */
+  --color-status-secure: #34d399;
+  --color-status-legacy: #fbbf24;
+  --color-status-broken: #f87171;
+  --color-status-educational: #60a5fa;
+  --color-status-not-encryption: #a5b4fc;
+
+  /* Status tinted surfaces */
+  --color-status-secure-bg: rgba(52, 211, 153, 0.1);
+  --color-status-secure-border: rgba(52, 211, 153, 0.36);
+  --color-status-legacy-bg: rgba(251, 191, 36, 0.1);
+  --color-status-legacy-border: rgba(251, 191, 36, 0.36);
+  --color-status-broken-bg: rgba(248, 113, 113, 0.1);
+  --color-status-broken-border: rgba(248, 113, 113, 0.36);
+  --color-status-educational-bg: rgba(96, 165, 250, 0.1);
+  --color-status-educational-border: rgba(96, 165, 250, 0.36);
+  --color-status-not-encryption-bg: rgba(165, 180, 252, 0.1);
+  --color-status-not-encryption-border: rgba(165, 180, 252, 0.36);
+
+  /* Input background */
+  --color-input-bg: #040912;
+
+  /* Always-dark tooltip bubble */
+  --color-tooltip-bg: #081224;
+  --color-tooltip-text: #edf4fc;
+  --color-tooltip-border: #234066;
+
+  /* Primary subtle tint */
+  --color-primary-tint: rgba(41, 189, 248, 0.1);
+  --color-primary-border-hover: rgba(56, 189, 248, 0.62);
+
+  /* Shadows — Dark */
+  --shadow-card: 0 1px 0 0 rgba(186, 230, 253, 0.04) inset, 0 10px 28px -12px rgba(0, 0, 0, 0.65);
+  --shadow-overlay: 0 18px 44px -8px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(56, 189, 248, 0.12) inset;
+
+  /* Enigma vintage mechanical instrument area */
+  --machine-panel: #14181f;
+  --machine-panel-deep: #0c0f14;
+  --machine-edge: #2c3442;
+  --machine-brass: #d4af5a;
+  --machine-brass-dim: #9e813f;
+  --machine-key: #1f2530;
+  --machine-key-top: #2c3444;
+  --machine-lamp-off: #1e2430;
+  --machine-lamp-on: #ffbe55;
+
+  /* Radii */
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-modal: 16px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+
+  /* Layout */
+  --header-height: 64px;
+  --tabbar-height: 64px;
+  --container-max: 1200px;
+  --reading-max: 760px;
+
+  /* Fonts (preserved self-hosted stack) */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-arabic: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+
+  /* Presenter scaling */
+  --font-scale: 1;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Core Palette — Light (cool glacial alabaster, abyssal ink, electric ocean azure, royal cobalt) */
+  --color-bg: #f0f5fb;
+  --color-surface: #ffffff;
+  --color-surface-raised: #e3edf8;
+  --color-surface-inset: #e9f1fa;
+  --color-border: #c3d4e8;
+  --color-border-subtle: rgba(6, 17, 32, 0.08);
+  --color-text: #061120;
+  --color-text-muted: #405875;
+  --color-primary: #0273b3;
+  --color-primary-hover: #035f96;
+  --color-on-primary: #ffffff;
+  --color-accent: #1d4ed8;
+
+  /* Logo-matched gradient tokens */
+  --grad-brand-start: #0369a1;
+  --grad-brand-mid: #0284c7;
+  --grad-brand-end: #0891b2;
+  --grad-btn-primary: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #0284c7 100%);
+  --grad-btn-primary-hover: linear-gradient(135deg, #075985 0%, #0369a1 100%);
+  --color-logo-frame-bg: #050c18;
+  --color-logo-frame-border: rgba(2, 132, 199, 0.35);
+
+  /* Atmospheric grid, flowing ribbon glow & bevel highlights */
+  --color-grid-line: rgba(2, 115, 179, 0.055);
+  --color-bevel-top: rgba(255, 255, 255, 0.9);
+  --color-glow-primary: rgba(2, 132, 199, 0.14);
+  --color-glow-accent: rgba(29, 78, 216, 0.09);
+  --color-wave-glow-1: rgba(14, 165, 233, 0.09);
+  --color-wave-glow-2: rgba(37, 99, 235, 0.06);
+  --color-trace-line: rgba(2, 132, 199, 0.42);
+
+  /* Status Colors — Light */
+  --color-status-secure: #047857;
+  --color-status-legacy: #b45309;
+  --color-status-broken: #b91c1c;
+  --color-status-educational: #1d4ed8;
+  --color-status-not-encryption: #4338ca;
+
+  /* Status tinted surfaces */
+  --color-status-secure-bg: rgba(4, 120, 87, 0.08);
+  --color-status-secure-border: rgba(4, 120, 87, 0.34);
+  --color-status-legacy-bg: rgba(180, 83, 9, 0.08);
+  --color-status-legacy-border: rgba(180, 83, 9, 0.34);
+  --color-status-broken-bg: rgba(185, 28, 28, 0.08);
+  --color-status-broken-border: rgba(185, 28, 28, 0.34);
+  --color-status-educational-bg: rgba(29, 78, 216, 0.08);
+  --color-status-educational-border: rgba(29, 78, 216, 0.34);
+  --color-status-not-encryption-bg: rgba(67, 56, 202, 0.08);
+  --color-status-not-encryption-border: rgba(67, 56, 202, 0.34);
+
+  /* Input background */
+  --color-input-bg: #ffffff;
+
+  /* Tooltip stays dark in both themes */
+  --color-tooltip-bg: #081224;
+  --color-tooltip-text: #edf4fc;
+  --color-tooltip-border: #234066;
+
+  /* Primary subtle tint */
+  --color-primary-tint: rgba(2, 115, 179, 0.08);
+  --color-primary-border-hover: rgba(2, 115, 179, 0.55);
+
+  /* Shadows — Light */
+  --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.85) inset, 0 2px 6px -2px rgba(6, 17, 32, 0.06), 0 10px 24px -14px rgba(2, 84, 148, 0.12);
+  --shadow-overlay: 0 16px 36px -8px rgba(6, 17, 32, 0.16), 0 2px 8px -2px rgba(6, 17, 32, 0.06);
+}
+
+html.presenter {
+  --font-scale: 1.15;
+}

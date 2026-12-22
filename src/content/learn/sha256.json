@@ -1,0 +1,29 @@
+{
+  "story": "Designed by the NSA and published by NIST in 2001 as part of the SHA-2 family, SHA-256 creates a unique fixed-length 256-bit digital fingerprint for any input—whether an empty string or an entire movie.",
+  "simpleExplanation": "SHA-256 is like a magical blender for text. Drop in a tiny word or a whole book and it always produces a 64-character smoothie code. Change just one tiny letter and the code changes completely—and you can NEVER un-blend it back!",
+  "steps": [
+    "Encode the input message as UTF-8 bytes and pad it with a '1' bit, zeros, and the 64-bit message length.",
+    "Process 512-bit blocks through 64 rounds of bitwise rotations, shifts, modular additions, and round constants.",
+    "Combine the eight 32-bit state words into a fixed 256-bit (64 hex character) digest.",
+    "Verify the avalanche effect: flipping 1 bit of input changes roughly 50% of the output bits."
+  ],
+  "example": {
+    "headers": ["Input", "SHA-256 Digest (64 hex chars)"],
+    "rows": [
+      ["\"\"", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+      ["\"abc\"", "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"]
+    ]
+  },
+  "strengths": [
+    "Collision-resistant and preimage-resistant—computationally infeasible to reverse or forge.",
+    "Fast, deterministic, and built into browsers via Web Crypto API."
+  ],
+  "weaknesses": [
+    "NOT encryption: there is no key and no decrypt function.",
+    "Fast hashes alone should not store raw passwords without salting and slow KDFs like PBKDF2/Argon2."
+  ],
+  "uses": [
+    "Verifying file downloads and software integrity.",
+    "Digital signatures, TLS certificates, Git commits, and Merkle trees."
+  ]
+}

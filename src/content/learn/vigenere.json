@@ -1,0 +1,32 @@
+{
+  "story": "First described by Giovan Battista Bellaso in 1553 and later misattributed to Blaise de Vigenere, this polyalphabetic substitution cipher uses different shifts for different letters based on a repeating keyword. It resisted simple cracking for roughly 300 years and earned the nickname 'the indecipherable cipher'.",
+  "simpleExplanation": "Instead of using one shift for the whole message like Caesar, you pick a secret word. Each letter in your secret word tells you how far to shift the next letter of your message, and you repeat the word until you finish.",
+  "steps": [
+    "Choose a keyword containing only A–Z letters (up to 32 letters).",
+    "Repeat the keyword over each English letter of your message (skipping spaces and punctuation).",
+    "Each keyword letter supplies a shift: A=0, B=1, …, Z=25.",
+    "Shift each message letter forward by its paired keyword letter mod 26 (or backward to decrypt)."
+  ],
+  "example": {
+    "headers": ["Plain", "Key", "Shift", "Formula", "Cipher"],
+    "rows": [
+      ["A", "L", "11", "(0 + 11) mod 26", "L"],
+      ["T", "E", "4", "(19 + 4) mod 26", "X"],
+      ["T", "M", "12", "(19 + 12) mod 26", "F"],
+      ["A", "O", "14", "(0 + 14) mod 26", "O"],
+      ["C", "N", "13", "(2 + 13) mod 26", "P"]
+    ]
+  },
+  "strengths": [
+    "Flattens single-letter frequency peaks compared to monoalphabetic ciphers.",
+    "Keyspace grows exponentially with keyword length (26^k)."
+  ],
+  "weaknesses": [
+    "Repeating the keyword creates periodic patterns that Kasiski examination and index of coincidence expose.",
+    "Once the keyword length is known, each column behaves like a weak Caesar cipher."
+  ],
+  "uses": [
+    "Teaching polyalphabetic substitution and classical cryptanalysis.",
+    "Historical bridge toward the unbreakable One-Time Pad."
+  ]
+}

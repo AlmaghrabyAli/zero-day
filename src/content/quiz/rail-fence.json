@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Which family of classical ciphers does Rail Fence belong to?",
+    "options": ["Substitution", "Transposition", "Public-key", "Cryptographic hash"],
+    "correctIndex": 1,
+    "explanation": "Rail Fence keeps every character unchanged and only rearranges their positions."
+  },
+  {
+    "question": "Does Rail Fence alter English letter frequencies?",
+    "options": [
+      "Yes, it flattens them completely",
+      "No, every original character appears the exact same number of times",
+      "Yes, it replaces vowels with X",
+      "Only when rails = 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because characters are only moved, not substituted, letter counts remain identical."
+  },
+  {
+    "question": "In Zero Day, what happens if you pick more rails than the text length?",
+    "options": [
+      "It pads the text with spaces",
+      "It shows a friendly validation error",
+      "It switches to Caesar",
+      "It crashes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The rail count must be between 2 and 10 and no greater than the number of characters in the text."
+  },
+  {
+    "question": "How does Rail Fence in Zero Day handle Arabic text and emoji?",
+    "options": [
+      "Strips them out",
+      "Operates on Unicode code points so they round-trip exactly",
+      "Converts them to hex first",
+      "Merges them with X"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using Array.from keeps multi-byte characters and emoji intact without splitting surrogate pairs."
+  }
+]

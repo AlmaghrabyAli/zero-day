@@ -1,0 +1,41 @@
+[
+  {
+    "question": "In RSA, which key is used to encrypt a message and which key decrypts it?",
+    "options": [
+      "Public key encrypts; private key decrypts",
+      "Private key encrypts; no key decrypts",
+      "Both use the same single shift number",
+      "A 16-byte salt encrypts and decrypts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anyone can encrypt with your public key, while only you hold the private key to decrypt."
+  },
+  {
+    "question": "In RSA learn mode with p = 61, q = 53, and e = 17, what is the modulus n?",
+    "options": ["114", "3120", "3233", "2753"],
+    "correctIndex": 2,
+    "explanation": "n = p × q = 61 × 53 = 3233."
+  },
+  {
+    "question": "Why is the maximum message size limited to 190 bytes in Real mode (2048-bit RSA-OAEP SHA-256)?",
+    "options": [
+      "Web Crypto blocks larger messages due to OAEP padding overhead",
+      "JavaScript strings stop at 190 characters",
+      "RSA converts text to Morse code",
+      "Browsers reject HTTPS"
+    ],
+    "correctIndex": 0,
+    "explanation": "256-byte modulus minus 2×32-byte SHA-256 hashes minus 2 padding bytes = 190 bytes max. Real systems encrypt an AES key with RSA."
+  },
+  {
+    "question": "What mathematical problem protects real 2048-bit RSA keys?",
+    "options": [
+      "Factoring a huge modulus n back into its two prime factors p and q",
+      "Shifting letters by 3",
+      "Counting vowels in English",
+      "Sorting Base64 strings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tiny primes like 61×53 can be factored instantly, whereas 2048-bit moduli are infeasible to factor."
+  }
+]
